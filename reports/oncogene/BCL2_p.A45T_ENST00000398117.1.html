@@ -1,0 +1,142 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BCL2 p.A45T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>BCL2 p.A45T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>BCL2</td></tr><tr><td>Mutation (CDS)</td><td>c.133G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A45T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P10415' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P10415' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>BCL2 A45T replaces alanine with threonine, creating a candidate phosphoacceptor and a TP motif at position 45; this window passed all three analysis gates. No exact-substitution clinical or functional evidence was identified in the retrieved sources, so A45T pathogenicity and associated phenotypes remain unestablished here. The accessible T45 window produced significant predicted gains for 15 kinases, including MAPK14, MAPK10, MAPK8, CDK9, DYRK3/4, HIPK1/2/3, and VRK2. Experimental studies support BCL2 regulation by JNK1 and p38 at other loop residues, but do not establish phosphorylation of the newly created T45 site [<a href="#ref-3" class="ref-link" title="JNK1-Mediated Phosphorylation of Bcl-2 Regulates Starvation-Induced Autophagy">3</a>, <a href="#ref-4" class="ref-link" title="Bcl-2 Phosphorylation by p38 MAPK: identification of target sites and biologic consequences.">4</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>BCL2 A45T may make follicular lymphoma cells more sensitive to survival-factor withdrawal by creating a p38α phosphorylation site</h3><p>BCL2 A45T creates a Thr-Pro motif at position 45 with a predicted gain in recognition by MAPK14 (p38α). At other BCL2 loop sites, T56 and S87, p38-mediated phosphorylation has been linked to reduced antiapoptotic activity; p38 can also trigger cytochrome c release from isolated human memory B-cell mitochondria [<a href="#ref-4" class="ref-link" title="Bcl-2 Phosphorylation by p38 MAPK: identification of target sites and biologic consequences.">4</a>][<a href="#ref-6" class="ref-link" title="Nerve growth factor inhibits apoptosis in memory B lymphocytes via inactivation of p38 MAPK, prevention of Bcl-2 phosphorylation, and cytochrome c release.">6</a>]. I predict that, after survival-factor withdrawal, p38α phosphorylates T45 and thereby weakens BCL2 protection: A45T lymphoma cells should release cytochrome c earlier than otherwise identical A45 cells. BCL2 coding mutations are associated with outcomes in follicular lymphoma, but that association does not establish a clinical effect for A45T [<a href="#ref-2" class="ref-link" title="BCL2 mutations are associated with increased risk of transformation and shortened survival in follicular lymphoma">2</a>].</p><h4>Disease context</h4><ul><li>Follicular lymphoma, specifically malignant B cells that depend on BCL2 for survival</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>45</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 45 (T)</p><p class='muted'>Position: <strong>45</strong></p><figure class="card">  <figcaption><strong>45</strong></figcaption>  <pre class="codeblock">
+Positions:  38                                 45                                 52   
+Wildtype:   A    P    P    G    A    A    P    <span class="mut">A</span>    P    G    I    F    S    S    Q    
+Mutant:     A    P    P    G    A    A    P    <span class="mut">T</span>    P    G    I    F    S    S    Q    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK14</td><td>0.00%</td><td>79.98%</td><td>+79.98%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>In A45T cells, site-resolved targeted phosphoproteomics should detect an increase in pT45 relative to total mutant BCL2 after survival-factor withdrawal, before appreciable cytochrome c release. Acute MAPK14 depletion should reduce that increase.</li><li>At matched BCL2 abundance and comparable pT56 and pS87, a larger fraction of A45T cells than T45A-reverted cells should release cytochrome c early and activate caspases later. MAPK14 depletion should narrow this genotype difference; rescue with wild-type, but not kinase-dead, p38α should restore it. An equal reduction in apoptosis in both genotypes would show a general p38 effect, not support a T45-specific mechanism.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>A human follicular lymphoma B-cell model with verified BCL2 dependence, edited at the expressed endogenous BCL2 allele to generate matched A45T and T45A-reverted clones.</li></ul><h4>Assays</h4><ul><li>Run a survival-factor-withdrawal time course. Quantify BCL2 pT45, pT56, pS87 and total BCL2 by targeted mass spectrometry; measure cytochrome c release and subsequent caspase activation in parallel.</li><li>Cross BCL2 genotype with acute MAPK14 depletion and rescue by depletion-resistant wild-type or kinase-dead p38α. Test whether kinase activity restores both pT45 and the excess early cytochrome c release in A45T cells.</li><li>To distinguish direct phosphorylation from an indirect kinase cascade, incubate purified A45T BCL2 substrate with active or kinase-dead p38α and localize any phosphate to T45 by mass spectrometry.</li></ul><h4>Controls and confounders</h4><ul><li>Use unstressed cells and independently edited clones; match BCL2 abundance and mitochondrial localization. Verify p38 activation after withdrawal and comparable expression of the two kinase rescue constructs.</li><li>Use site-localizing fragment ions and synthetic phosphopeptide standards to distinguish pT45 from phosphorylation of nearby S50 or S51. A wild-type sample alone cannot resolve that ambiguity.</li><li>Measure pT56 and pS87 rather than attributing all p38-dependent death to T45. If these established sites differ between genotypes, compare A45 and A45T on the same T56A/S87A background to test whether T45 can contribute independently.</li></ul><h4>Feasibility notes</h4><p class='muted'>Establish that the mutant peptide is measurable and that withdrawal activates p38 before extensive cell death. Without those checks, a negative pT45 result is not interpretable.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Neither cellular T45 phosphorylation nor an A45T-associated patient phenotype is established. Other predicted kinases could recognize T45, and phosphorylation can enhance rather than weaken BCL2 protection in other settings [<a href="#ref-5" class="ref-link" title="Mono- and multisite phosphorylation enhances Bcl2&#x27;s antiapoptotic function and inhibition of cell cycle entry functions">5</a>].</li><li>No directional mRNA prediction is registered. The proposed event is an acute change in mitochondrial protein function, and p38-triggered cytochrome c release has been observed in isolated mitochondria [<a href="#ref-6" class="ref-link" title="Nerve growth factor inhibits apoptosis in memory B lymphocytes via inactivation of p38 MAPK, prevention of Bcl-2 phosphorylation, and cytochrome c release.">6</a>]. Disease-versus-normal single-cell RNA measurements cannot isolate A45T or test this phosphorylation event.</li></ul></details></article>
+    </section>
+    
+
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>BCL2 A45T may make follicular lymphoma cells more sensitive to survival-factor withdrawal by creating a p38α phosphorylation site</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8509036' target='_blank' rel='noopener'>B Cell Lymphoma 2: A Potential Therapeutic Target for Cancer Therapy</a></p><p class='muted'>Reviews BCL2-mediated survival, cancer associations, and therapeutic targeting. Discusses flexible-loop phosphorylation at Thr69, Ser70, and Ser87 and regulation by growth-factor-activated kinases.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC8509036</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/25452615' target='_blank' rel='noopener'>BCL2 mutations are associated with increased risk of transformation and shortened survival in follicular lymphoma</a></p><p class='muted'>BCL2 coding mutations at follicular lymphoma diagnosis were associated with increased transformation risk and lymphoma-related mortality. Some tested mutant proteins showed enhanced antiapoptotic activity; the retrieved evidence does not identify A45T specifically.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID25452615</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2478643' target='_blank' rel='noopener'>JNK1-Mediated Phosphorylation of Bcl-2 Regulates Starvation-Induced Autophagy</a></p><p class='muted'>Starvation-induced JNK1, but not JNK2, mediated BCL2 phosphorylation at T69, S70, and S87, dissociation from Beclin 1, and autophagy activation. This provides experimental context for a predicted kinase, MAPK8/JNK1, but not evidence for T45 phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID18570871</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/16714293' target='_blank' rel='noopener'>Bcl-2 Phosphorylation by p38 MAPK: identification of target sites and biologic consequences.</a></p><p class='muted'>Identifies Thr56 and Ser87 as p38 MAPK phosphorylation sites and associates their phosphorylation with decreased BCL2 antiapoptotic activity. Serum-deprivation experiments implicate p38alpha-dependent BCL2 phosphorylation in early cytochrome c release and caspase activation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID16714293</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.pnas.org/doi/10.1073/pnas.2533920100' target='_blank' rel='noopener'>Mono- and multisite phosphorylation enhances Bcl2&#x27;s antiapoptotic function and inhibition of cell cycle entry functions</a></p><p class='muted'>Reports enhancement of BCL2 survival and cell-cycle-entry inhibitory functions by mono- and multisite phosphorylation. Provides a contrasting functional context to studies associating BCL2 phosphorylation with reduced antiapoptotic activity.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID14660795</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/11495898' target='_blank' rel='noopener'>Nerve growth factor inhibits apoptosis in memory B lymphocytes via inactivation of p38 MAPK, prevention of Bcl-2 phosphorylation, and cytochrome c release.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID11495898</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>
