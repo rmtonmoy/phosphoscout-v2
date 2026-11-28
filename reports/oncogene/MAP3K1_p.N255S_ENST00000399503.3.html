@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MAP3K1 p.N255S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MAP3K1 p.N255S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MAP3K1</td></tr><tr><td>Mutation (CDS)</td><td>c.764A&gt;G</td></tr><tr><td>Mutation (AA)</td><td>p.N255S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q13233' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q13233' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>N255S replaces asparagine with serine, creating a potential phospho-acceptor at residue 255 within a cluster of EPSD-supported phosphosites. No exact-substitution clinical classification, associated phenotype, or functional study was identified in the retrieved literature. All six retained windows passed accessibility screening; predictions increased MAPK11 specificity at S252 and introduced TRPM7 specificity at S255, while decreasing PRKCA specificity at S252 and PRKCE, PRKCI, TAOK1, and TAOK2 specificity at S256. These are computational predictions, not evidence that these kinases phosphorylate MAP3K1 at these sites in cells.</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TRPM7 phosphorylation of the serine created by MAP3K1 N255S may strengthen RHOA binding and impair Sertoli cell differentiation</h3><p>N255S creates a serine at MAP3K1 residue 255 with a predicted gain in TRPM7 substrate preference. I hypothesize that TRPM7-dependent phosphorylation at S255 strengthens MAP3K1 binding to active RHOA. A different gonadal-dysgenesis allele, MAP3K1 R186G, increased RHOA binding and β-catenin signaling in cell models and raised FOXL2 while lowering DMRT1 mRNA in NT2/D1 cells [<a href="#ref-7" class="ref-link" title="MAP3K1 Variant Causes Hyperactivation of Wnt4/β-Catenin/FOXL2 Signaling Contributing to 46,XY Disorders/Differences of Sex Development">7</a>]. If pS255 similarly increases RHOA binding in developing 46,XY gonadal supporting cells, it should favor β-catenin signaling and reduce the fraction of cells that acquire Sertoli identity.</p><h4>Disease context</h4><ul><li>46,XY gonadal dysgenesis during fetal gonadal supporting-cell differentiation; the disease association is established for other MAP3K1 alleles, not N255S.</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>255</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 255 (S)</p><p class='muted'>Position: <strong>255</strong></p><figure class="card">  <figcaption><strong>255</strong></figcaption>  <pre class="codeblock">
+Positions:  248                                255                                262  
+Wildtype:   R    R    S    P    S    P    G    <span class="mut">N</span>    S    P    S    G    R    T    V    
+Mutant:     R    R    S    P    S    P    G    <span class="mut">S</span>    S    P    S    G    R    T    V    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>TRPM7</td><td>0.00%</td><td>83.32%</td><td>+83.32%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>In N255S supporting-cell progenitors, acute TRPM7 depletion should lower pS255 occupancy measured by site-resolved targeted phosphoproteomics. Full-length active TRPM7 should restore occupancy; a kinase-dead TRPM7 with matched channel current should not.</li><li>At equal protein concentrations, GTP-bound RHOA should bind more strongly to an N255S MAP3K1 regulatory fragment carrying phosphate only at S255 than to the identical unphosphorylated fragment. If verified pS255 does not increase binding, the proposed link to RHOA fails even if TRPM7 phosphorylates the site.</li><li>During Sertoli differentiation, N255S cells should show increased nuclear β-catenin before the FOXL2 increase, DMRT1 decrease and reduction in Sertoli-cell yield. RHOA depletion should remove these mutant-specific downstream differences without eliminating pS255.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic 46,XY human iPSC lines differentiated through gonadal supporting-cell progenitors toward Sertoli cells: heterozygous N255S, a corrected wild-type clone, and heterozygous N255A as the nonphosphorylatable position-255 control.</li></ul><h4>Assays</h4><ul><li>Measure mutant-allele pS255 occupancy after TRPM7 knockdown and rescue with RNAi-resistant active or kinase-dead TRPM7. Test direct phosphorylation independently with purified TRPM7 and an N255S MAP3K1 regulatory fragment.</li><li>Compare GTP–RHOA binding to matched pS255 and unphosphorylated N255S fragments. In cells, quantify RHOA co-immunoprecipitated per unit of recovered MAP3K1, controlling for the amount of active RHOA in the input.</li><li>Across the three MAP3K1 genotypes, test whether active TRPM7 selectively restores the N255S-associated increase in nuclear β-catenin and FOXL2 and the reduction in DMRT1 and SOX9/AMH double-positive Sertoli-cell yield. Repeat with RHOA depletion to place the binding step downstream of pS255.</li></ul><h4>Controls and confounders</h4><ul><li>Use heavy phosphopeptide standards and fragments that distinguish pS255 from adjacent pS256; quantify pS252 and pS256 separately and normalize pS255 to total mutant MAP3K1. N255A alone cannot exclude altered recognition of neighboring sites.</li><li>Match TRPM7 abundance and verify channel current in both rescue conditions. Track viability and differentiation stage so that altered ion transport or loss of progenitors is not mistaken for a kinase-dependent fate change.</li></ul><h4>Feasibility notes</h4><p class='muted'>First verify endogenous TRPM7 protein and site-localizable pS255 in the relevant progenitors. If active TRPM7 does not restore pS255 despite verified catalytic activity and assay sensitivity, downstream expression changes cannot validate this mechanism.</p></details><details class='details' open><summary>Limitations</summary><ul><li>No retrieved study associates N255S itself with gonadal dysgenesis or establishes that TRPM7 phosphorylates MAP3K1. The direction of the proposed pS255 effect on RHOA binding is unmeasured.</li><li>Disease-versus-normal RNA cannot identify the initiating allele, measure pS255, or separate a change within supporting cells from a change in their maturation states. Define the lineage independently of FOXL2 and DMRT1 and compare donors at matched developmental stages.</li><li>If suitable 46,XY dysgenesis and control samples are unavailable in the single-cell census, the expression predictions remain untested; adult testis or 46,XX ovary is not an equivalent comparator.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Requested fetal gonadal supporting cells in MAP3K1-associated 46,XY gonadal dysgenesis versus unaffected, gestational-age-matched 46,XY controls; no matching disease label was available in Census 2025-11-08</p><h5>Predictions tested</h5><ul><li>None; preregistered predictions were</li><li>FOXL2 up</li><li>DMRT1 down</li></ul><h5>Observed results</h5><p>No differential-expression comparison was run</p><h5>Limitations</h5><p>Available disease labels contain neither gonadal dysgenesis nor a matching disorder of sex development; unrelated diseases cannot adequately test these lineage- and developmental-stage-specific predictions. Disease-labeled expression data would not establish N255S-dependent phosphorylation or mutation causality even if a suitable comparison existed</p><p><strong>Verdict:</strong> UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>TRPM7 phosphorylation of the serine created by MAP3K1 N255S may strengthen RHOA binding and impair Sertoli cell differentiation</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://journals.sagepub.com/doi/10.1177/1947601913513950' target='_blank' rel='noopener'>MAP3K1</a></p><p class='muted'>Reviews MAP3K1 kinase and ubiquitin-ligase functions, JNK/ERK signaling, and context-dependent regulation of survival, migration, and apoptosis. Discusses MAP3K1 in sex development and cancer.</p><p class='muted' style='margin-top:6px'>ID: <code>Pham2013</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.oncokb.org/gene/MAP3K1/germline' target='_blank' rel='noopener'>MAP3K1 | OncoKB</a></p><p class='muted'>Summarizes MAP3K1 signaling and gene-level cancer associations, including truncating mutations and deletions in breast cancer, particularly luminal A tumors. Also describes germline MAP3K1 involvement in disorders of sex development; it does not establish N255S pathogenicity.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKB_MAP3K1</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2997363' target='_blank' rel='noopener'>Mutations in MAP3K1 Cause 46,XY Disorders of Sex Development and Implicate a Common Signal Transduction Pathway in Human Testis Determination</a></p><p class='muted'>Identifies familial and sporadic MAP3K1 mutations in 46,XY disorders of sex development. Patient-derived cells showed altered downstream p38 and ERK1/2 phosphorylation and enhanced RHOA binding; the reported substitutions are not N255S.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID21129722</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11810052' target='_blank' rel='noopener'>Pleiotropic functions of TAO kinases and their dysregulation in neurological disorders</a></p><p class='muted'>Reviews TAOK1/TAOK2 regulation of stress-activated MAPK pathways and neurodevelopmental functions. Provides context for the predicted TAOK specificity changes but does not establish phosphorylation of MAP3K1 S256.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11810052</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/18365021' target='_blank' rel='noopener'>Massive autophosphorylation of the Ser/Thr-rich domain controls protein kinase activity of TRPM6 and TRPM7.</a></p><p class='muted'>Reports that extensive TRPM6/TRPM7 autophosphorylation promotes substrate phosphorylation and implicates a Ser/Thr-rich region in substrate recognition. This contextualizes TRPM7 substrate regulation but does not identify MAP3K1 as a substrate.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID18365021</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/14581471' target='_blank' rel='noopener'>RhoA binds to the amino terminus of MEKK1 and regulates its kinase activity.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID14581471</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2022.736988/full' target='_blank' rel='noopener'>MAP3K1 Variant Causes Hyperactivation of Wnt4/β-Catenin/FOXL2 Signaling Contributing to 46,XY Disorders/Differences of Sex Development</a></p><p class='muted' style='margin-top:6px'>ID: <code>Chen2022</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

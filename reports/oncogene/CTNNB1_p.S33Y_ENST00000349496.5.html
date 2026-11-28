@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CTNNB1 p.S33Y</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>CTNNB1 p.S33Y</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>CTNNB1</td></tr><tr><td>Mutation (CDS)</td><td>c.98C&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.S33Y</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P35222' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P35222' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>S33Y replaces serine 33 with tyrosine in the N-terminal phosphorylation-regulated degron; OncoKB classifies this exact substitution as oncogenic and reports activating experimental evidence and occurrence in brain cancers [<a href="#ref-1" class="ref-link" title="CTNNB1 S33Y Somatic — OncoKB">1</a>]. S33 is normally part of the GSK3β-dependent phosphorylation cascade that enables β-TrCP docking [<a href="#ref-2" class="ref-link" title="Mutational scanning reveals oncogenic CTNNB1 mutations have diverse effects on signaling">2</a>]. All five evidence-supported windows passed the accessibility gate, and the Y30 window showed predicted specificity increases for HER2 and VEGFR3. The central S33→Y33 change is an S/T-to-Y class swap and was not quantified. These kinase predictions are not experimental validation: retrieved literature identifies JAK3 as a Y30 kinase, but the searches did not establish HER2- or VEGFR3-mediated Y30 phosphorylation [<a href="#ref-4" class="ref-link" title="Phosphorylation-Dependent Regulation of WNT/Beta-Catenin Signaling">4</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>CTNNB1 S33Y may strengthen tumor-cell junctions by making β-catenin Y30 a better HER2 substrate</h3><p>CTNNB1 S33Y is predicted to increase HER2 preference for β-catenin Y30 and thus increase Y30 phosphorylation when HER2 is active. JAK3-mediated phosphorylation of Y30, Y64 and Y86 has been linked to α-catenin binding and localization of β-catenin at adherens junctions [<a href="#ref-6" class="ref-link" title="Janus kinase 3 regulates adherens junctions and epithelial mesenchymal transition through β-catenin">6</a>]. An intact E-cadherin–catenin complex supports tumor-embolus cohesion in inflammatory breast cancer [<a href="#ref-7" class="ref-link" title="An intact overexpressed E-cadherin/alpha,beta-catenin axis characterizes the lymphovascular emboli of inflammatory breast carcinoma.">7</a>], and activated NOTCH3 has been observed in HER2-positive emboli [<a href="#ref-8" class="ref-link" title="The lymphovascular embolus of inflammatory breast cancer exhibits a Notch 3 addiction">8</a>]. I predict that HER2-dependent phosphorylation at Y30 retains a larger fraction of S33Y β-catenin at junctions, allowing clusters to maintain cell contact and sustain NOTCH3 signaling under mechanical stress even at matched total β-catenin abundance.</p><h4>Disease context</h4><ul><li>HER2-positive inflammatory breast cancer, specifically E-cadherin-positive tumor cells in lymphovascular emboli; the proposed mechanism is conditional on CTNNB1 S33Y being present.</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>30</strong></h4><p class='muted'>Known phosphosite at position 30 in the EPSD database</p><p class='muted'>Position: <strong>30</strong></p><figure class="card">  <figcaption><strong>30</strong></figcaption>  <pre class="codeblock">
+Positions:  23                                                33                  37   
+Wildtype:   S    H    W    Q    Q    Q    S    Y    L    D    <span class="mut">S</span>    G    I    H    S    
+Mutant:     S    H    W    Q    Q    Q    S    Y    L    D    <span class="mut">Y</span>    G    I    H    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>HER2</td><td>49.53%</td><td>89.71%</td><td>+40.18%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Allele-resolved targeted phosphoproteomics will show higher Y30 occupancy on S33Y than on wild-type β-catenin with HER2 active, and a larger drop on the S33Y allele after acute HER2 inhibition. An increase confined to the newly introduced Y33 would not support the prediction.</li><li>At matched total β-catenin, S33Y clusters will have a larger α-catenin-bound fraction of β-catenin and resist fragmentation better than Y30F/S33Y clusters. After ERBB2 depletion, catalytically active HER2, but not kinase-dead HER2, should restore this Y30-dependent cohesion advantage.</li><li>After identical mechanical stress, S33Y clusters should retain nuclear cleaved NOTCH3 and HES5/HEY2 expression better than Y30F/S33Y clusters. If Y30F reduces cohesion without reducing these readouts in viable cells, the proposed link from adhesion to NOTCH3 is not supported.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>E-cadherin-positive, HER2-active inflammatory breast cancer spheroids with isogenic endogenous CTNNB1 alleles: wild type, S33Y, Y30F and cis Y30F/S33Y.</li></ul><h4>Assays</h4><ul><li>Quantify allele-specific pY30 by targeted mass spectrometry before and after acute HER2 inhibition. Use isotope-labeled standards and site-localizing fragments that distinguish pY30 from pY33. Test direct catalysis separately with purified HER2 and matched wild-type and S33Y β-catenin substrates.</li><li>Deplete ERBB2 and rescue with depletion-resistant active or kinase-dead HER2. Measure the fraction of β-catenin bound to α-catenin, its junctional localization, and the fraction of size-matched clusters that remain intact after standardized shear.</li><li>In surviving clusters, measure nuclear cleaved NOTCH3 and HES5/HEY2 RNA. Use NOTCH3 knockdown to test whether it removes the transcriptional response while leaving the early pY30 response intact.</li></ul><h4>Controls and confounders</h4><ul><li>Measure β-catenin abundance and half-life in S33Y and Y30F/S33Y cells; a difference in protein turnover would confound the adhesion comparison.</li><li>Control for JAK3 with parallel depletion and monitor Y64, Y86 and Y654 phosphorylation. HER2 inhibitor sensitivity alone cannot establish that HER2 directly phosphorylates Y30.</li><li>Match starting cluster size, E-cadherin abundance and viability; measure junctional changes before differential death can select for intact clusters.</li></ul><h4>Feasibility notes</h4><p class='muted'>Site localization is the first decision point. If the mutant peptide cannot be assigned unambiguously to pY30 rather than pY33, neither a bulk phosphotyrosine signal nor a cohesion phenotype can validate the kinase prediction.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Neither direct HER2 phosphorylation of Y30 nor co-occurrence of S33Y with active HER2 in inflammatory breast cancer is established by the cited sources.</li><li>The junctional precedent involves several JAK3 sites. Y30 may not contribute independently, and NOTCH3 activity may persist independently of cell contact.</li><li>Disease-versus-normal RNA differences can test the predicted NOTCH3 state, not the S33Y allele, Y30 occupancy or kinase identity. Samples lacking inflammatory breast cancer subtype or embolus annotation are not a clean test of the stated context.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>HES5</span><span class='chip'>HEY2</span><span class='chip'>CTNNB1</span><span class='chip'>ERBB2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;malignant cell&#x27; and disease == &#x27;HER2 positive breast carcinoma&#x27; and is_primary_data == True</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;luminal epithelial cell of mammary gland&#x27; and disease == &#x27;normal&#x27; and is_primary_data == True</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>ERBB2</td><td>+0.440</td><td>0.823</td><td>25.9</td><td>6.97 &times; 10<sup>&minus;130</sup></td><td>2.79 &times; 10<sup>&minus;129</sup></td></tr><tr><td>HES5</td><td>−0.002</td><td>−0.040</td><td>−11.8</td><td>4.12 &times; 10<sup>&minus;32</sup></td><td>8.24 &times; 10<sup>&minus;32</sup></td></tr><tr><td>HEY2</td><td>+0.051</td><td>0.242</td><td>7.6</td><td>3.93 &times; 10<sup>&minus;14</sup></td><td>5.24 &times; 10<sup>&minus;14</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CTNNB1</td><td>+0.000</td><td>0.001</td><td>0.0</td><td>9.73 &times; 10<sup>&minus;1</sup></td><td>9.73 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>HER2-positive breast malignant cells versus normal mammary luminal epithelial cells, not specifically inflammatory breast cancer</p><h5>Predictions tested</h5><ul><li>HES5 up</li><li>HEY2 up</li></ul><h5>Observed results</h5><ul><li>HES5 was essentially unchanged and weakly opposite in direction (difference -0.00185; d=-0.0395)</li><li>HEY2 increased (difference 0.0509; d=0.242), but failed the minimum absolute difference of 0.1</li><li>Neither prediction was met or decisively opposed</li></ul><h5>Limitations</h5><p>The selected disease is broader than the predicted inflammatory subtype; embolus enrichment, CTNNB1 S33Y status, HER2 activity, Y30 phosphorylation, junctional localization, and mechanical stress were not established. Disease-associated expression cannot establish mutation-specific causality. Cell-level Welch tests do not account for donor dependence, and cross-dataset differences may confound malignant-versus-normal comparisons. ERBB2 and CTNNB1 are context genes and do not affect the verdict</p><p><strong>Verdict:</strong> UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>CTNNB1 S33Y may strengthen tumor-cell junctions by making β-catenin Y30 a better HER2 substrate</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.oncokb.org/gene/CTNNB1/S33Y' target='_blank' rel='noopener'>CTNNB1 S33Y Somatic — OncoKB</a></p><p class='muted'>Classifies S33Y as oncogenic and describes activating experimental findings, including increased β-catenin activity and proliferation. Reports this substitution in brain cancers.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKBS33Y</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.nature.com/articles/s41588-025-02496-5' target='_blank' rel='noopener'>Mutational scanning reveals oncogenic CTNNB1 mutations have diverse effects on signaling</a></p><p class='muted'>Examines functional variation among CTNNB1 exon 3 mutations. Describes CK1 priming at S45, GSK3β phosphorylation at T41/S37/S33, and β-TrCP recognition of the phosphorylated degron.</p><p class='muted' style='margin-top:6px'>ID: <code>DegronMutationalScan</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5797067' target='_blank' rel='noopener'>Exon 3 mutations of CTNNB1 drive tumorigenesis: a review</a></p><p class='muted'>Reviews cancer-associated CTNNB1 exon 3 mutations and their effects on phosphorylation-dependent β-catenin turnover. Identifies S33, S37, T41, and S45 as important regulatory phosphorylation sites.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC5797067</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8964056' target='_blank' rel='noopener'>Phosphorylation-Dependent Regulation of WNT/Beta-Catenin Signaling</a></p><p class='muted'>Reviews how β-catenin phosphorylation regulates stability, localization, and binding partners. Lists CK2-associated S29 phosphorylation and JAK3-associated Y30 phosphorylation, linking the latter to α-catenin interaction.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC8964056</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/23071104' target='_blank' rel='noopener'>Expression of Wnt3 activates Wnt/β-catenin pathway and promotes EMT-like phenotype in trastuzumab-resistant HER2-overexpressing breast cancer cells.</a></p><p class='muted'>Reports Wnt3-dependent β-catenin activation, EGFR transactivation, and an EMT-like phenotype in trastuzumab-resistant HER2-overexpressing breast cancer cells. Provides pathway-level HER2/WNT context, not evidence that HER2 phosphorylates β-catenin Y30.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID23071104</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.ncbi.nlm.nih.gov/pubmed/28821617' target='_blank' rel='noopener'>Janus kinase 3 regulates adherens junctions and epithelial mesenchymal transition through β-catenin</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID28821617</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/11431364' target='_blank' rel='noopener'>An intact overexpressed E-cadherin/alpha,beta-catenin axis characterizes the lymphovascular emboli of inflammatory breast carcinoma.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID11431364</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://www.nature.com/articles/onc2010405' target='_blank' rel='noopener'>The lymphovascular embolus of inflammatory breast cancer exhibits a Notch 3 addiction</a></p><p class='muted' style='margin-top:6px'>ID: <code>Xiao2011</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

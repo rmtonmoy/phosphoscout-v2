@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WWTR1 p.A79S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>WWTR1 p.A79S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>WWTR1</td></tr><tr><td>Mutation (CDS)</td><td>c.235G&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.A79S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q9GZV5' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q9GZV5' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>A79S replaces alanine with serine and creates a candidate phospho-acceptor at residue 79; no mutation-specific clinical or functional report was found in the retrieved searches. The new site passed the accessibility gate and produced significant predicted gains for 32 kinases, including PAK1–6, AURKA/B/C, and AKT2. Residue 79 lies 10 residues upstream of the established regulatory site S89, whose phosphorylation promotes TAZ cytoplasmic retention [<a href="#ref-1" class="ref-link" title="Interaction of the Hippo Pathway and Phosphatases in Tumorigenesis">1</a>]. We infer that A79S could introduce additional phosphorylation-dependent regulation, but neither phosphorylation of S79 nor its functional consequences are experimentally established by these results.</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>WWTR1 A79S may create an AURKA phosphorylation site that stabilizes TAZ and blunts cetuximab response in colorectal cancer</h3><p>WWTR1 A79S creates a serine at position 79 of TAZ, where the model predicts a gain in AURKA substrate preference. In cetuximab-resistant colorectal cancer models, AURKA inhibition reduced TAZ protein abundance, and elevated TAZ sustained resistance even when YAP1 was suppressed [<a href="#ref-4" class="ref-link" title="Aurora kinase A drives non-canonical YAP1/TAZ crosstalk to sustain primary resistance to anti-EGFR therapies in colorectal cancer.">4</a>]. We predict that AURKA phosphorylation of the new S79 would extend TAZ protein half-life, sustain TAZ–TEAD transcription, and make A79S cells less sensitive than wild-type cells to an initial cetuximab exposure.</p><h4>Disease context</h4><ul><li>Metastatic colorectal cancer with primary resistance to cetuximab</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>79</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 79 (S)</p><p class='muted'>Position: <strong>79</strong></p><figure class="card">  <figcaption><strong>79</strong></figcaption>  <pre class="codeblock">
+Positions:  72                                 79                                 86   
+Wildtype:   G    H    P    G    P    R    L    <span class="mut">A</span>    G    G    A    Q    H    V    R    
+Mutant:     G    H    P    G    P    R    L    <span class="mut">S</span>    G    G    A    Q    H    V    R    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>AURKA</td><td>0.00%</td><td>70.10%</td><td>+70.10%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics should detect the site-localized TAZ peptide L[pS]GGAQHVR in A79S cells. Acute AURKA depletion should lower the phosphorylated fraction before total TAZ abundance or cell-cycle composition changes.</li><li>With YAP1 suppressed, pulse–chase measurements should show a longer TAZ half-life in A79S cells than in S79A revertants. Acute AURKA loss should narrow that difference. A change in nuclear localization without a half-life difference would argue against stabilization.</li><li>On first cetuximab exposure, A79S cells should retain more TEAD reporter activity and clonogenic survival than revertants, each normalized to its own vehicle control. TEAD blockade should remove the mutant survival advantage without removing the early pS79 signal.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>A cetuximab-responsive, RAS/BRAF-wild-type colorectal cancer organoid expressing endogenous TAZ and AURKA. Compare parental A79, an endogenous A79S knock-in, and an independently edited S79A revertant.</li></ul><h4>Assays</h4><ul><li>Quantify pS79 and its unmodified counterpart by targeted mass spectrometry with isotope-labeled standards. Test direct phosphorylation separately using purified AURKA and wild-type or A79S TAZ, with kinase-dead AURKA as a control.</li><li>Acutely deplete AURKA and rescue with depletion-resistant active or kinase-dead AURKA. Only active AURKA should restore pS79 and the A79S-versus-revertant differences in TAZ half-life, TEAD output, and cetuximab survival.</li><li>Repeat the allele comparison after YAP1 suppression and after TEAD blockade to test whether the survival effect persists without YAP1 but requires TEAD activity.</li></ul><h4>Controls and confounders</h4><ul><li>Match cell-cycle phase, epithelial density, and untreated growth. Measure WWTR1 mRNA, total TAZ, nuclear TAZ, and pS89 relative to total TAZ alongside the pulse–chase assay.</li><li>Test AURKB and PAK1/2 as alternative predicted kinases. A fall in bulk TAZ after an AURKA inhibitor, without an early fall in the pS79 fraction, is not evidence for this mechanism.</li></ul><h4>Feasibility notes</h4><p class='muted'>Establish endogenous pS79 detectability and a measurable baseline cetuximab response before interpreting survival assays. The S79A revertant restores the original wild-type residue.</p></details><details class='details' open><summary>Limitations</summary><ul><li>No supplied source establishes A79S in resistant colorectal tumors, cellular phosphorylation of S79, or a stabilizing effect of that phosphorylation.</li><li>The key uncertainty is whether AURKA changes TAZ turnover through S79 rather than indirectly through YAP1, cell-cycle changes, or another kinase.</li><li>Disease-versus-normal single-cell RNA can test the predicted transcriptional pattern, not attribute it to A79S or AURKA. Without pretreatment and response annotations, it cannot test the resistance-specific context.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>AXL</span><span class='chip'>CCN2</span><span class='chip'>WWTR1</span><span class='chip'>AURKA</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;colon&#x27; and cell_type == &#x27;malignant cell&#x27; and disease == &#x27;colorectal cancer&#x27; and is_primary_data == True</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;colon&#x27; and cell_type == &#x27;colon epithelial cell&#x27; and disease == &#x27;normal&#x27; and is_primary_data == True</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>AXL</td><td>−0.022</td><td>−0.203</td><td>−23.9</td><td>6.68 &times; 10<sup>&minus;125</sup></td><td>2.67 &times; 10<sup>&minus;124</sup></td></tr><tr><td>WWTR1</td><td>−0.026</td><td>−0.169</td><td>−16.4</td><td>1.58 &times; 10<sup>&minus;60</sup></td><td>3.16 &times; 10<sup>&minus;60</sup></td></tr><tr><td>CCN2</td><td>−0.063</td><td>−0.169</td><td>−16.4</td><td>7.27 &times; 10<sup>&minus;60</sup></td><td>9.69 &times; 10<sup>&minus;60</sup></td></tr><tr><td>AURKA</td><td>+0.018</td><td>0.059</td><td>4.7</td><td>2.43 &times; 10<sup>&minus;6</sup></td><td>2.43 &times; 10<sup>&minus;6</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Colon colorectal-cancer malignant cells versus normal colon epithelial cells</p><h5>Predictions tested</h5><ul><li>AXL up</li><li>CCN2 up</li></ul><h5>Observed results</h5><p>Both predictions were weak (0 met, 0 opposed, 2 weak); AXL decreased slightly (Δ=-0.0219, d=-0.203), and CCN2 decreased slightly (Δ=-0.0633, d=-0.169); neither met the absolute mean-difference threshold of 0.1, and CCN2 also failed the absolute effect-size threshold of 0.2</p><h5>Limitations</h5><p>A79S genotype, metastatic stage, pretreatment status, and cetuximab resistance were not established; disease-versus-normal expression can at best be consistent with the mechanism, not demonstrate mutation causality, phosphorylation, or TAZ stabilization; individual-cell Welch tests do not account for donor dependence, and dataset and epithelial-state differences may confound results</p><p><strong>Verdict:</strong> UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>WWTR1 A79S may create an AURKA phosphorylation site that stabilizes TAZ and blunts cetuximab response in colorectal cancer</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7564220' target='_blank' rel='noopener'>Interaction of the Hippo Pathway and Phosphatases in Tumorigenesis</a></p><p class='muted'>Reviews LATS-dependent phosphorylation of TAZ at S66, S89, S117, and S311. Describes S89-dependent 14-3-3 binding and cytoplasmic retention, and S311-dependent sequential phosphorylation and degradation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7564220</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2019.00060/full' target='_blank' rel='noopener'>WW Domain-Containing Proteins YAP and TAZ in the Hippo Pathway as Key Regulators in Stemness Maintenance, Tissue Homeostasis, and Tumorigenesis</a></p><p class='muted'>Reviews YAP/TAZ regulation in tissue homeostasis and cancer. Explains how TAZ S89 phosphorylation mediates 14-3-3 binding and how S311 phosphorylation primes CK1-dependent phosphodegron formation.</p><p class='muted' style='margin-top:6px'>ID: <code>HippoWWDomainReview</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9221450' target='_blank' rel='noopener'>Unraveling the Biology of Epithelioid Hemangioendothelioma, a TAZ–CAMTA1 Fusion Driven Sarcoma</a></p><p class='muted'>Reviews TAZ–CAMTA1-driven epithelioid hemangioendothelioma and normal Hippo regulation of TAZ. Describes TEAD-dependent transcription and inhibitory TAZ phosphorylation; the disease-associated fusion is distinct from A79S.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9221450</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40917509' target='_blank' rel='noopener'>Aurora kinase A drives non-canonical YAP1/TAZ crosstalk to sustain primary resistance to anti-EGFR therapies in colorectal cancer.</a></p><p class='muted'>Reports AURKA-dependent YAP1/TAZ crosstalk supporting stemness and resistance to anti-EGFR therapies in colorectal cancer. This provides pathway-level context for the predicted AURKA gain, not evidence that AURKA phosphorylates TAZ S79.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID40917509</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://atlasgeneticsoncology.org/gene/44545/wwtr1-(ww-domain-containing-transcription-regulator-1)' target='_blank' rel='noopener'>WWTR1 (WW domain containing transcription regulator 1)</a></p><p class='muted'>Describes TAZ domain organization, including its N-terminal TEAD-binding region and WW-domain-mediated interactions. Summarizes reported roles in breast cancer stem-cell self-renewal and tumor initiation.</p><p class='muted' style='margin-top:6px'>ID: <code>WWTR1Atlas</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/23372686' target='_blank' rel='noopener'>TAZ expression as a prognostic indicator in colorectal cancer</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID23372686</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

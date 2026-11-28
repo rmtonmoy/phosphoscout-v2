@@ -1,0 +1,154 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MYCN p.P44S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MYCN p.P44S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MYCN</td></tr><tr><td>Mutation (CDS)</td><td>c.130C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P44S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04198' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04198' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>P44S replaces proline 44 with serine, creating a potential phospho-acceptor immediately adjacent to EPSD-supported T43; both retained windows passed the accessibility gate. Computational scoring predicted reduced GSK3B specificity and increased NEK5, STK3, STK4, TNIK, and TTK specificity at T43, together with ten kinase-specificity gains at newly introduced S44. No exact P44S-specific clinical or functional evidence was identified in the retrieved sources, so its clinical significance remains unresolved here. The different substitution P44L is reported in cancers and has experimental evidence of activating effects, but those findings do not establish equivalent effects for P44S [<a href="#ref-1" class="ref-link" title="Molecular Mechanisms of MYCN Dysregulation in Cancers">1</a>, <a href="#ref-2" class="ref-link" title="Multiple mechanisms of MYCN dysregulation in Wilms tumour">2</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>MYCN P44S may shift GSK3B phosphorylation from T43 to S44 without preserving FBXW7 recognition</h3><p>MYCN P44S is predicted to reduce GSK3B preference for T43 while creating a GSK3B acceptor at S44. FBXW7 favors phosphothreonine–proline motifs [<a href="#ref-6" class="ref-link" title="The Highs and Lows of FBXW7: New Insights into Substrate Affinity in Disease and Development">6</a>] and regulates N-MYC turnover through the established T58/S62 degron [<a href="#ref-4" class="ref-link" title="Structural basis of N-Myc binding by Aurora-A and its destabilization by kinase inhibitors">4</a>]. I propose that phosphorylated T43 provides an additional FBXW7 contact and that phosphorylation one residue later, at S44, would not fully restore it. The predicted consequence is a longer N-MYC half-life and sustained expression of growth-promoting targets such as ODC1, a direct N-MYC target linked to polyamine-dependent neuroblastoma proliferation [<a href="#ref-7" class="ref-link" title="Inhibition of polyamine synthesis and uptake reduces tumor progression and prolongs survival in mouse models of neuroblastoma.">7</a>].</p><h4>Disease context</h4><ul><li>N-MYC-dependent neuroblastoma</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>43</strong></h4><p class='muted'>Known phosphosite at position 43 in the EPSD database</p><p class='muted'>Position: <strong>43</strong></p><figure class="card">  <figcaption><strong>43</strong></figcaption>  <pre class="codeblock">
+Positions:  36                                      44                            50   
+Wildtype:   Y    F    G    G    P    D    S    T    <span class="mut">P</span>    P    G    E    D    I    W    
+Mutant:     Y    F    G    G    P    D    S    T    <span class="mut">S</span>    P    G    E    D    I    W    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>GSK3B</td><td>60.28%</td><td>8.07%</td><td>−52.21%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>44</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 44 (S)</p><p class='muted'>Position: <strong>44</strong></p><figure class="card">  <figcaption><strong>44</strong></figcaption>  <pre class="codeblock">
+Positions:  37                                 44                                 51   
+Wildtype:   F    G    G    P    D    S    T    <span class="mut">P</span>    P    G    E    D    I    W    K    
+Mutant:     F    G    G    P    D    S    T    <span class="mut">S</span>    P    G    E    D    I    W    K    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>GSK3B</td><td>0.00%</td><td>84.07%</td><td>+84.07%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>After acute GSK3B depletion, site-resolved targeted phosphoproteomics should show a larger decrease in N-MYC-normalized pT43 occupancy in wild type than in P44S, and a decrease in pS44 occupancy in P44S. Unchanged total phosphorylation across the region would not refute this positional shift.</li><li>On peptides excluding T58, FBXW7 should bind wild-type pT43 more strongly than either unphosphorylated wild type or mutant pS44. Failure to detect phosphate-dependent wild-type binding with a working positive control would reject the proposed auxiliary contact, even if P44S alters half-life.</li><li>At matched MYCN expression and comparable T58/S62 phosphorylation, P44S should show less K48-linked N-MYC ubiquitination and a longer half-life than wild type. FBXW7 depletion should narrow the allele differences in half-life, ODC1 expression, and proliferation.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>An FBXW7-intact human neuroblastoma cell model with isogenic wild-type and P44S MYCN at matched copy number and transcript abundance.</li><li>Purified GSK3B and FBXW7 substrate-binding domain for independent tests of phosphorylation and phosphopeptide recognition.</li></ul><h4>Assays</h4><ul><li>Compare wild type, P44S, T43A, and P44A. T43A tests loss of the candidate contact; P44A removes the proline without introducing a new acceptor. Measure pT43 and pS44 by targeted mass spectrometry with site-localizing fragment ions and labeled positional standards.</li><li>Deplete GSK3B and rescue with active or kinase-dead GSK3B. Only active kinase should restore the predicted wild-type pT43 and mutant pS44 signals. Test direct site assignment independently with purified kinase.</li><li>Measure FBXW7 affinity for unphosphorylated, pT43-only, and pS44-only peptides in the applicable sequence backgrounds. Include mutant pT43 to separate loss of the adjacent proline from relocation of the phosphate.</li><li>Measure N-MYC half-life by pulse-chase, K48-linked ubiquitination, ODC1 mRNA, and DNA synthesis before and after FBXW7 depletion and add-back. Add-back should restore faster turnover preferentially to wild type, not to T43A or P44S.</li></ul><h4>Controls and confounders</h4><ul><li>Use the canonical phosphorylated T58/S62 degron as the FBXW7 binding positive control. Monitor T58/S62 occupancy and Aurora-A association across alleles to distinguish the proposed contact from the known stabilization mechanism [<a href="#ref-4" class="ref-link" title="Structural basis of N-Myc binding by Aurora-A and its destabilization by kinase inhibitors">4</a>].</li><li>Resolve S42, T43, and S44 phosphopeptide positional isomers and account for doubly phosphorylated species. Other kinases may maintain bulk occupancy after GSK3B depletion.</li><li>Measure MYCN mRNA separately from protein half-life because GSK3 perturbation can change MYCN transcript levels in neuroblastoma [<a href="#ref-3" class="ref-link" title="GSK3 inhibitors regulate MYCN mRNA levels and reduce neuroblastoma cell viability through multiple mechanisms, including p53 and Wnt signaling.">3</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>The peptide-binding comparison is the most informative first test: it asks whether phosphate position matters to FBXW7 without interference from T58, Aurora-A, or changes in MYCN transcription.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Neither direct GSK3B phosphorylation at these sites nor FBXW7 binding to pT43 has been demonstrated. S44 is a newly available acceptor, not an observed phosphosite.</li><li>The established T58/S62 degron may dominate turnover even if the isolated pT43 peptide binds FBXW7.</li><li>Disease-versus-normal single-cell expression tests N-MYC pathway output, not P44S causality. MYCN or ODC1 copy number, proliferation, and developmental state can produce the same expression differences.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>ODC1</span><span class='chip'>SLC3A2</span><span class='chip'>MYCN</span><span class='chip'>GSK3B</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;adrenal gland&#x27; and disease == &#x27;neuroblastoma&#x27; and is_primary_data == True</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;adrenal gland&#x27; and disease == &#x27;normal&#x27; and is_primary_data == True</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MYCN</td><td>+0.423</td><td>0.766</td><td>168.7</td><td>0</td><td>0</td></tr><tr><td>GSK3B</td><td>+0.693</td><td>0.716</td><td>177.4</td><td>0</td><td>0</td></tr><tr><td>ODC1</td><td>+0.093</td><td>0.229</td><td>54.8</td><td>0</td><td>0</td></tr><tr><td>SLC3A2</td><td>+0.013</td><td>0.020</td><td>5.0</td><td>4.75 &times; 10<sup>&minus;7</sup></td><td>4.75 &times; 10<sup>&minus;7</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Adrenal neuroblastoma versus normal adrenal tissue, using a tissue-only fallback rather than matched sympathoblasts</p><h5>Predictions tested</h5><ul><li>ODC1 up</li><li>SLC3A2 up</li></ul><h5>Observed results</h5><ul><li>ODC1 increased modestly (difference 0.0933; Cohen&#x27;s d 0.229) but missed the required absolute difference of 0.1</li><li>SLC3A2 showed a negligible increase (difference 0.0126; d 0.0202), below both magnitude thresholds</li><li>Both predictions were weak; neither was met or opposed</li><li>MYCN and GSK3B were higher but are context genes and do not affect the verdict</li></ul><h5>Limitations</h5><p>Cell-composition differences can dilute or confound the tissue-only comparison; developmental matching and N-MYC dependence were not established. Individual-cell Welch tests do not account for donor dependence, so tiny q-values are weak evidence. Disease labels do not establish P44S status, phosphorylation, FBXW7 binding, or N-MYC half-life; even matching expression would only be consistent with, not establish, mutation causality</p><p><strong>Verdict:</strong> UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>MYCN P44S may shift GSK3B phosphorylation from T43 to S44 without preserving FBXW7 recognition</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2020.625332/full' target='_blank' rel='noopener'>Molecular Mechanisms of MYCN Dysregulation in Cancers</a></p><p class='muted'>Reviews N-MYC transcriptional functions, cancer associations, and regulation of protein stability through phosphorylation and ubiquitination. Discusses activating P44L evidence, but does not establish effects of P44S.</p><p class='muted' style='margin-top:6px'>ID: <code>Liu2021</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4466681' target='_blank' rel='noopener'>Multiple mechanisms of MYCN dysregulation in Wilms tumour</a></p><p class='muted'>Reports recurrent somatic MYCN P44L in Wilms tumours and additional mechanisms of MYCN dysregulation, including copy-number gain and hypomethylation. This is same-codon context, not evidence for P44S.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4466681</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/24282277' target='_blank' rel='noopener'>GSK3 inhibitors regulate MYCN mRNA levels and reduce neuroblastoma cell viability through multiple mechanisms, including p53 and Wnt signaling.</a></p><p class='muted'>Reports GSK3-mediated regulation of MYCN mRNA and reduced neuroblastoma viability following GSK3 inhibition, with contributions from p53 and Wnt signaling. It supplies pathway context for predicted GSK3 shifts, not validation of T43 or S44 phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID24282277</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.pnas.org/doi/10.1073/pnas.1610626113' target='_blank' rel='noopener'>Structural basis of N-Myc binding by Aurora-A and its destabilization by kinase inhibitors</a></p><p class='muted'>Demonstrates Aurora-A interaction with N-MYC regions flanking MYC box I and explains how inhibitor-induced conformational changes disrupt the complex. Proposes a mechanism connecting Aurora-A binding to altered FBXW7-mediated ubiquitination.</p><p class='muted' style='margin-top:6px'>ID: <code>Richards2016</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/16912192' target='_blank' rel='noopener'>Inhibition of phosphatidylinositol 3-kinase destabilizes Mycn protein and blocks malignant progression in neuroblastoma</a></p><p class='muted'>Reports MYCN destabilization and inhibition of malignant progression following PI3K inhibition in neuroblastoma. Provides broader signaling and protein-stability context without testing P44S.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID16912192</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC10486803' target='_blank' rel='noopener'>The Highs and Lows of FBXW7: New Insights into Substrate Affinity in Disease and Development</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC10486803</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/30700572' target='_blank' rel='noopener'>Inhibition of polyamine synthesis and uptake reduces tumor progression and prolongs survival in mouse models of neuroblastoma.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID30700572</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CREBBP p.A259T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>CREBBP p.A259T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>CREBBP</td></tr><tr><td>Mutation (CDS)</td><td>c.775G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A259T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q92793' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q92793' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>A259T replaces alanine with threonine and creates a potential phospho-acceptor at residue 259. OncoKB states that this exact substitution has not been specifically reviewed and its biological significance is unknown; the retrieved evidence does not establish variant-specific pathogenicity or a phenotype [<a href="#ref-2" class="ref-link" title="CREBBP A259T | OncoKB">2</a>]. The new T259 window passed the modeled accessibility gate and showed significant predicted gains for NEK2, NEK4, NEK5, and NEK9. These results suggest a possible phosphorylation-site gain, but neither phosphorylation of T259 nor direct modification by these kinases was experimentally established in the retrieved sources.</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>CREBBP A259T may make HLA-DR expression sensitive to NEK2 in germinal center B-cell–like lymphoma</h3><p>A259T creates a threonine at CREBBP residue 259 with a predicted gain of NEK2 recognition. We hypothesize that NEK2-dependent phosphorylation of T259 would reduce occupancy of the CREBBP protein (CBP) at the HLA-DRA regulatory region without lowering total CBP abundance. CREBBP depletion in germinal center–derived lymphoma cells reduces H3K27 acetylation at MHC class II regulatory elements and lowers surface HLA-DR [<a href="#ref-7" class="ref-link" title="CREBBP Inactivation Promotes the Development of HDAC3-Dependent Lymphomas">7</a>]. We predict that A259T could produce this phenotype in a kinase-dependent manner, weakening HLA-DR–restricted CD4 T-cell activation.</p><h4>Disease context</h4><ul><li>Germinal center B-cell–like diffuse large B-cell lymphoma (GCB-DLBCL)</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>259</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 259 (T)</p><p class='muted'>Position: <strong>259</strong></p><figure class="card">  <figcaption><strong>259</strong></figcaption>  <pre class="codeblock">
+Positions:  252                                259                                266  
+Wildtype:   G    H    A    G    L    N    T    <span class="mut">A</span>    Q    A    G    G    M    A    K    
+Mutant:     G    H    A    G    L    N    T    <span class="mut">T</span>    Q    A    G    G    M    A    K    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>NEK2</td><td>0.00%</td><td>65.03%</td><td>+65.03%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics should detect endogenous pT259 on mutant CBP and show a decrease relative to mutant CBP abundance after acute NEK2 depletion. A signal localized only to adjacent T258 would not support the hypothesis.</li><li>At matched cell-cycle phase and total CBP abundance, A259T cells should have lower CBP occupancy and H3K27 acetylation upstream of HLA-DRA than precise T259A revertants. NEK2 depletion should narrow this genotype difference; reintroducing active, but not kinase-dead, NEK2 should restore it.</li><li>Surface HLA-DR and HLA-DR–restricted CD4 reporter activation should follow the chromatin change. Equal responses to NEK2 depletion in A259T and revertant cells would favor a site-independent NEK2 effect.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>An HLA-DR–positive, NEK2-expressing human GCB-DLBCL line with intact parental CREBBP and EP300; compare independent endogenous heterozygous A259T knock-in clones, parental cells and precise T259A revertants.</li></ul><h4>Assays</h4><ul><li>Immunoprecipitate CBP and quantify pT259 by targeted LC–MS/MS using heavy pT258 and pT259 standards and site-discriminating fragment ions. Test direct phosphorylation separately with purified NEK2 and a mutant CBP fragment.</li><li>Cross CREBBP genotype with acute NEK2 depletion and rescue by depletion-resistant active or kinase-dead NEK2. Measure pT259 first, then CBP occupancy and H3K27ac upstream of HLA-DRA, HLA-DRA mRNA and surface HLA-DR.</li><li>Compare activation of an HLA-matched, peptide-specific CD4 reporter across the same conditions. Include HLA-DR blockade to establish that the functional readout depends on class II presentation.</li></ul><h4>Controls and confounders</h4><ul><li>Match cell-cycle phase and viability across genotypes; measure total and nuclear CBP, NEK2 depletion and rescue-protein abundance. Include an unrelated acetylated locus as a chromatin control.</li><li>If pT259 persists after verified NEK2 depletion, test NEK4, NEK5 and NEK9 rather than attributing the residual signal to NEK2.</li></ul><h4>Feasibility notes</h4><p class='muted'>Resolving T259 from T258 is the first decision point. If those phosphopeptides cannot be distinguished, HLA-DR changes alone cannot validate the proposed site mechanism.</p></details><details class='details' open><summary>Limitations</summary><ul><li>A259T has unknown biological significance [<a href="#ref-2" class="ref-link" title="CREBBP A259T | OncoKB">2</a>]. Neither its occurrence in GCB-DLBCL nor endogenous T259 phosphorylation by NEK2 is established by the cited evidence.</li><li>The predicted kinase gain does not specify the functional sign of phosphorylation. Reduced chromatin occupancy is the key unverified step; unchanged occupancy despite verified pT259 would argue against this mechanism.</li><li>Disease-versus-normal single-cell expression cannot isolate A259T. Other CREBBP lesions, interferon exposure and differences in germinal center B-cell state can affect HLA-DRA independently.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>HLA-DRA</span><span class='chip'>CREBBP</span><span class='chip'>NEK2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and cell_type == &#x27;malignant cell&#x27; and disease == &#x27;diffuse large B-cell lymphoma&#x27; and is_primary_data == True</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and cell_type == &#x27;germinal center B cell&#x27; and disease == &#x27;normal&#x27; and is_primary_data == True</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>HLA-DRA</td><td>−3.325</td><td>−12.053</td><td>−95.9</td><td>0</td><td>0</td></tr><tr><td>CREBBP</td><td>+0.140</td><td>0.196</td><td>8.7</td><td>6.94 &times; 10<sup>&minus;18</sup></td><td>1.04 &times; 10<sup>&minus;17</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>NEK2</td><td>−0.005</td><td>−0.015</td><td>−0.5</td><td>6.03 &times; 10<sup>&minus;1</sup></td><td>6.03 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Lymph-node DLBCL malignant cells versus normal lymph-node germinal center B cells</p><h5>Predictions tested</h5><ul><li>HLA-DRA down</li></ul><h5>Observed results</h5><ul><li>HLA-DRA met the prediction (difference −3.325 on ln(CPTT + 1), Cohen&#x27;s d −12.053, reported q=0)</li><li>Context-only CREBBP showed a small positive effect and NEK2 negligible change; neither contributes to the verdict</li></ul><h5>Limitations</h5><p>Disease labels do not establish A259T status, GCB subtype, untreated status, or maturation/cell-cycle matching; this disease-level association is consistent with the predicted phenotype but cannot establish mutation causality, NEK2-dependent phosphorylation, CBP occupancy or protein abundance, or impaired T-cell activation. Individual-cell Welch tests ignore donor dependence, and potentially different datasets may confound the unusually large HLA-DRA effect</p><p><strong>Verdict:</strong> SUPPORTS</p><p><strong>Confidence:</strong> medium</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>CREBBP A259T may make HLA-DR expression sensitive to NEK2 in germinal center B-cell–like lymphoma</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://medlineplus.gov/download/genetics/gene/crebbp.pdf' target='_blank' rel='noopener'>CREBBP gene</a></p><p class='muted'>Describes CBP-mediated histone acetylation and transcriptional coactivation, its developmental functions, and CREBBP-associated developmental disorders and cancers. It does not establish a clinical effect of A259T.</p><p class='muted' style='margin-top:6px'>ID: <code>CREBBP_MedlinePlus</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.oncokb.org/gene/CREBBP/A259T' target='_blank' rel='noopener'>CREBBP A259T | OncoKB</a></p><p class='muted'>States that CREBBP A259T has not specifically been reviewed by the OncoKB team and that its biological significance is unknown.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKB_CREBBP_A259T</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://aacrjournals.org/cancerdiscovery/article/7/3/322/5810/The-CREBBP-Acetyltransferase-Is-a' target='_blank' rel='noopener'>The CREBBP Acetyltransferase Is a Haploinsufficient Tumor Suppressor in B-cell Lymphoma</a></p><p class='muted'>Reports that reduced Crebbp dosage cooperates with Bcl2 deregulation to promote B-cell lymphoma, establishing haploinsufficient tumor-suppressor activity. These findings concern CREBBP dosage, not A259T.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC5386396</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='http://elm.eu.org/elms/MOD_NEK2_1.html' target='_blank' rel='noopener'>ELM - Detail for MOD_NEK2_1</a></p><p class='muted'>Summarizes experimentally derived NEK phosphorylation-motif preferences. It reports threonine preference for NEK4 and NEK5 and approximately equal serine/threonine preference for NEK2 and NEK9, but does not identify CREBBP T259 as a substrate.</p><p class='muted' style='margin-top:6px'>ID: <code>ELM_NEK2_Motif</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.nature.com/articles/s41586-022-05575-3' target='_blank' rel='noopener'>An atlas of substrate specificities for the human serine/threonine kinome</a></p><p class='muted'>Profiles substrate-sequence specificity for 303 human serine/threonine kinases using synthetic peptide libraries and applies those motifs to computational kinase assignment. Provides general context for motif-based predictions, not experimental validation of CREBBP A259T.</p><p class='muted' style='margin-top:6px'>ID: <code>ST_Kinome_Atlas</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/37816504' target='_blank' rel='noopener'>Bifunctional Inhibitor Reveals NEK2 as a Therapeutic Target and Regulator of Oncogenic Pathways in Lymphoma</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID37816504</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5300005' target='_blank' rel='noopener'>CREBBP Inactivation Promotes the Development of HDAC3-Dependent Lymphomas</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC5300005</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://www.pnas.org/doi/10.1073/pnas.1619555114' target='_blank' rel='noopener'>Inactivation of CREBBP expands the germinal center B cell compartment, down-regulates MHCII expression and promotes DLBCL growth</a></p><p class='muted' style='margin-top:6px'>ID: <code>CREBBP_HLADRA_DLBCL</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

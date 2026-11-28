@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.C176S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.C176S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.526T&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.C176S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04637' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04637' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>C176S replaces a zinc-coordinating cysteine in the p53 DNA-binding domain; biochemical work classifies it as a zinc-binding-defective mutant and reports preclinical sensitivity to the zinc metallochaperone ZMC1 [<a href="#ref-2" class="ref-link" title="Zinc shapes the folding landscape of p53 and establishes a pathway for reactivating structurally diverse cancer mutants">2</a>]. OncoKB&#x27;s retrieved description reports this substitution in papillary serous cystadenocarcinoma, but a formal clinical pathogenicity classification was not verified in this session [<a href="#ref-5" class="ref-link" title="TP53 C176S | OncoKB">5</a>]. The analysis identifies a new potential phospho-acceptor at S176, creating an SP motif with significant predicted gains for 37 kinases, including DYRK1A, DYRK2, HIPK2, and multiple CDKs; nearby evidence-supported S183 has no returned significant kinase changes. Both windows pass the neighborhood-accessibility rule, although residue 176 itself is buried in the wild-type model. These predictions do not establish phosphorylation of mutant S176; the neighboring S183/S185 region has experimentally demonstrated phosphorylation-dependent effects on p53 DNA-binding cooperativity [<a href="#ref-3" class="ref-link" title="Phosphorylation Control of p53 DNA-Binding Cooperativity Balances Tumorigenesis and Aging">3</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>DYRK2 phosphorylation of the serine created by TP53 C176S may blunt the apoptotic response to DNA damage</h3><p>C176S weakens p53 zinc binding [<a href="#ref-2" class="ref-link" title="Zinc shapes the folding landscape of p53 and establishes a pathway for reactivating structurally diverse cancer mutants">2</a>] and creates a Ser176–Pro177 motif for which the payload predicts a gain of DYRK2 recognition. DYRK2 promotes apoptosis through p53 Ser46 in wild-type colorectal cancer models [<a href="#ref-4" class="ref-link" title="DYRK2 promotes chemosensitivity via p53-mediated apoptosis after DNA damage in colorectal cancer.">4</a>], whereas phosphorylation at nearby Ser183/Ser185 can reduce p53 DNA-binding cooperativity [<a href="#ref-3" class="ref-link" title="Phosphorylation Control of p53 DNA-Binding Cooperativity Balances Tumorigenesis and Aging">3</a>]. I hypothesize that, after DNA damage in C176S uterine serous carcinoma cells, DYRK2 also phosphorylates Ser176. The distinguishing prediction is that, even at equal amounts of folded p53, pS176 would preferentially weaken binding at proapoptotic response elements and blunt apoptosis beyond the effect of zinc loss alone.</p><h4>Disease context</h4><ul><li>Uterine papillary serous carcinoma, specifically C176S-expressing tumor epithelium with residual p53 DNA-binding activity</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>176</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 176 (S)</p><p class='muted'>Position: <strong>176</strong></p><figure class="card">  <figcaption><strong>176</strong></figcaption>  <pre class="codeblock">
+Positions:  169                                176                                183  
+Wildtype:   M    T    E    V    V    R    R    <span class="mut">C</span>    P    H    H    E    R    C    S    
+Mutant:     M    T    E    V    V    R    R    <span class="mut">S</span>    P    H    H    E    R    C    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>DYRK2</td><td>0.00%</td><td>82.67%</td><td>+82.67%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>After matched DNA damage, targeted phosphoproteomics should detect site-localized pS176 on C176S p53. Its fractional occupancy should fall after acute DYRK2 depletion and recover with active, but not kinase-dead, DYRK2.</li><li>At matched zinc occupancy and folded protein concentration, purified C176S p53 bearing pS176 should bind the BBC3/PUMA response element less well than otherwise identical unphosphorylated C176S p53, with a smaller difference at the CDKN1A response element.</li><li>With the known Ser46 route blocked by S46A, restoring active DYRK2 should reduce BBC3 promoter occupancy and caspase activation more in C176S cells than in site-null C176A cells. Detection of pS176 without this selective functional effect would support phosphorylation, but not the proposed apoptotic mechanism.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic uterine serous carcinoma cells or organoids expressing TP53 C176S, site-null C176A, or wild-type p53 at matched allele dosage, with no second wild-type allele in the mutant models.</li></ul><h4>Assays</h4><ul><li>Following a matched DNA-damage pulse, immunopurify p53 and quantify phosphorylated and unmodified Ser176 peptides by targeted mass spectrometry with isotope-labeled standards. Monitor Ser46 and Ser183/Ser185 separately.</li><li>Deplete DYRK2 and rescue with depletion-resistant active or kinase-dead DYRK2. Measure p53 occupancy at BBC3 and CDKN1A, followed by BBC3 mRNA and cleaved caspase-3. Repeat the C176S versus C176A comparison on a common S46A background.</li><li>Titrate site-specifically phosphorylated and unphosphorylated C176S protein against the two response elements. Match zinc loading and folded p53 before interpreting differences in binding.</li></ul><h4>Controls and confounders</h4><ul><li>C176A removes the same native zinc ligand but is not necessarily folding-matched to C176S. A nonresponsive C176A line with no measurable baseline binding is not evidence of site-specific epistasis.</li><li>Match nuclear p53 abundance and DNA-damage burden, sample promoter occupancy before apoptotic cell loss, and include p53-null cells to estimate p53-independent DYRK2 effects.</li></ul><h4>Feasibility notes</h4><p class='muted'>First establish that C176S retains measurable promoter binding. If binding is detectable only during partial zinc rescue, a ZMC1 arm is justified by the preclinical C176S result [<a href="#ref-2" class="ref-link" title="Zinc shapes the folding landscape of p53 and establishes a pathway for reactivating structurally diverse cancer mutants">2</a>], but any positive finding would then apply only to that rescue condition.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Ser176 phosphorylation and DYRK2 dependence are unverified. Residue 176 is buried in the wild-type model; accessible neighbors do not establish exposure of mutant Ser176.</li><li>The established zinc-binding defect could account for all functional loss. Conversely, another predicted kinase could phosphorylate Ser176 without DYRK2 being required.</li><li>Disease-versus-normal RNA differences cannot distinguish C176S from other causes of p53 dysfunction or isolate phosphorylation from zinc loss. Without genotype and damage-state matching, lower BBC3 or PMAIP1 would be pathway-consistent but not mutation-specific evidence.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>No suitable uterine serous carcinoma versus normal uterine epithelial comparison was available in Census 2025-11-08</p><h5>Predictions tested</h5><p>None; BBC3 down and PMAIP1 down remain untested</p><h5>Observed results</h5><p>No differential-expression analysis ran; uterine malignant cells were absent, and queried uterine epithelial populations contained only normal cells</p><h5>Limitations</h5><p>Census disease labels cannot establish TP53 C176S status, Ser176 phosphorylation, equal folded p53, or comparable DNA-damage and cycling states; even an available disease-versus-normal difference could only be consistent with, not establish, this mutation-specific mechanism</p><p><strong>Verdict:</strong> UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>DYRK2 phosphorylation of the serine created by TP53 C176S may blunt the apoptotic response to DNA damage</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://medlineplus.gov/genetics/gene/tp53' target='_blank' rel='noopener'>TP53 gene: MedlinePlus Genetics</a></p><p class='muted'>Describes p53-mediated control of proliferation, DNA repair, and apoptosis. Links inherited TP53 mutations to Li-Fraumeni syndrome and somatic mutations to numerous cancers.</p><p class='muted' style='margin-top:6px'>ID: <code>MedlinePlusTP53</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7728444' target='_blank' rel='noopener'>Zinc shapes the folding landscape of p53 and establishes a pathway for reactivating structurally diverse cancer mutants</a></p><p class='muted'>Classifies C176S among direct zinc-ligand mutants with reduced zinc affinity but normal apo-protein stability. Reports enhanced ZMC1 sensitivity in cells expressing C176S, supporting a preclinical zinc-mediated rescue mechanism rather than a demonstrated phosphorylation mechanism.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7728444</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.uni-marburg.de/en/fb20/departments/zti/imo/pdf/cancerresearch-2020-timofeev.pdf/@@download/file/CancerResearch-2020-Timofeev.pdf' target='_blank' rel='noopener'>Phosphorylation Control of p53 DNA-Binding Cooperativity Balances Tumorigenesis and Aging</a></p><p class='muted'>Shows that human S183/S185 phosphorylation reduces cooperative p53 DNA binding and tumor-suppressive activity. Phosphorylation-deficient variants enhance tumor suppression but compromise tissue regeneration and longevity in mouse experiments; the paper also discusses prior evidence for Aurora B phosphorylation of S183.</p><p class='muted' style='margin-top:6px'>ID: <code>Timofeev2020</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/37776195' target='_blank' rel='noopener'>DYRK2 promotes chemosensitivity via p53-mediated apoptosis after DNA damage in colorectal cancer.</a></p><p class='muted'>Reports that DYRK2 promotes p53-Ser46 phosphorylation, apoptosis, and sensitivity to fluorouracil and oxaliplatin in p53-wild-type colorectal cancer models. This supports a relevant DYRK2–p53 signaling connection, not phosphorylation of C176S-derived S176.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID37776195</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.oncokb.org/gene/TP53/C176S' target='_blank' rel='noopener'>TP53 C176S | OncoKB</a></p><p class='muted'>The retrieved search description places C176S in the DNA-binding domain and reports its identification in papillary serous cystadenocarcinoma. Full-page extraction failed, so no additional classification or therapeutic claim was verified.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKBTP53C176S</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/9635683' target='_blank' rel='noopener'>Loss of p53 function in uterine papillary serous carcinoma</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID9635683</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/20471942' target='_blank' rel='noopener'>DNA binding cooperativity of p53 modulates the decision between cell-cycle arrest and apoptosis.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID20471942</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

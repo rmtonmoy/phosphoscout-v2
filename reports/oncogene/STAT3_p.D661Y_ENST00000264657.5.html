@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>STAT3 p.D661Y</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>STAT3 p.D661Y</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>STAT3</td></tr><tr><td>Mutation (CDS)</td><td>c.1981G&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.D661Y</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P40763' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P40763' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>STAT3 D661Y replaces aspartate with tyrosine in the SH2 dimerization domain and was identified in 7 of 77 patients with large granular lymphocytic leukemia in the original cohort [<a href="#ref-1" class="ref-link" title="Somatic STAT3 Mutations in Large Granular Lymphocytic Leukemia">1</a>]. The analysis retained known phosphosite Y657 and newly introduced candidate phospho-acceptor Y661; both windows passed the neighborhood accessibility criterion. At Y661, the specificity tool returned a significant predicted BTK increase from 0.0 to 85.45 percentile, whereas no kinase entries were returned for Y657. This is a computational prediction, not evidence that BTK phosphorylates Y661 in cells.</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>BTK phosphorylation of the tyrosine created by STAT3 D661Y may sustain MCL1 transcription in T-LGL leukemia</h3><p>STAT3 D661Y was identified in T-LGLL [<a href="#ref-1" class="ref-link" title="Somatic STAT3 Mutations in Large Granular Lymphocytic Leukemia">1</a>]. At position 661, the substitution creates a tyrosine with a predicted gain in BTK substrate preference; this does not establish phosphorylation. In leukemic T cells with active BTK, I predict that BTK phosphorylates Y661 and thereby prolongs STAT3 occupancy at the MCL1 promoter after an activating signal subsides. Sustained MCL1 transcription would then delay apoptosis, a prediction grounded in the link between STAT3 activity, Mcl-1 expression, and leukemic LGL survival [<a href="#ref-7" class="ref-link" title="Inhibition of STAT3 signaling leads to apoptosis of leukemic large granular lymphocytes and decreased Mcl-1 expression">7</a>].</p><h4>Disease context</h4><ul><li>T-cell large granular lymphocytic leukemia (T-LGLL), specifically D661Y-positive cytotoxic T-cell clones with endogenous, active BTK</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>661</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 661 (Y)</p><p class='muted'>Position: <strong>661</strong></p><figure class="card">  <figcaption><strong>661</strong></figcaption>  <pre class="codeblock">
+Positions:  654                                661                                668  
+Wildtype:   I    M    G    Y    K    I    M    <span class="mut">D</span>    A    T    N    I    L    V    S    
+Mutant:     I    M    G    Y    K    I    M    <span class="mut">Y</span>    A    T    N    I    L    V    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>BTK</td><td>0.00%</td><td>85.45%</td><td>+85.45%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>In sorted D661Y-positive clones with active BTK, targeted phosphoproteomics should localize phosphate to Y661, distinguish it from nearby Y657, and show a fall in pY661 relative to total mutant STAT3 after acute BTK depletion.</li><li>After stimulus withdrawal, BTK depletion should shorten STAT3 occupancy at the MCL1 promoter, reduce nascent MCL1 RNA, and accelerate apoptosis more in D661Y cells than in isogenic 661F cells, even at comparable STAT3 pY705. Equal effects in both genotypes would argue against Y661-specific signaling.</li><li>Re-expression of active BTK, but not kinase-dead BTK, should restore pY661 and the D661Y-specific survival advantage. Restoring MCL1 downstream should improve survival without restoring pY661.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Genotyped, clonotype-confirmed primary D661Y-positive CD3+CD8+ T-LGLL cells; verify BTK protein and activity in the sorted clone before testing the mechanism.</li><li>An endogenous-BTK-positive human effector T-cell model with isogenic STAT3 wild-type, D661Y, and D661F alleles; D661F is the Y661F site perturbation on the mutant background.</li></ul><h4>Assays</h4><ul><li>Use site-localizing targeted mass spectrometry with a heavy pY661 peptide standard in cells. Test direct catalysis separately with purified BTK and full-length D661Y STAT3, alongside no-kinase and kinase-dead controls.</li><li>Cross STAT3 genotype with acute BTK depletion and rescue by depletion-resistant active or kinase-dead BTK. After a matched activation pulse and washout, measure pY661, pY705, STAT3 promoter occupancy, nascent MCL1 RNA, and subsequent apoptosis.</li><li>Restore MCL1 independently of its native promoter after BTK depletion to test whether loss of MCL1 accounts for the survival phenotype.</li></ul><h4>Controls and confounders</h4><ul><li>Exclude B-cell and myeloid contamination when measuring BTK. Match STAT3 abundance, mutant allele dosage, and stimulus exposure; measure promoter occupancy and RNA before viability diverges.</li><li>Y661F may itself alter the SH2 interface. Require an acute effect of BTK loss within the unchanged D661Y genotype and a genotype-by-BTK interaction, not just a baseline difference between Y661 and F661 cells.</li></ul><h4>Feasibility notes</h4><p class='muted'>Prioritize endogenous BTK activity and site-localized pY661 in primary clones. If BTK is absent, adding it to an engineered model cannot establish this mechanism in those patients.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Neither cellular pY661 nor direct BTK phosphorylation at Y661 has been established. Accessibility was assessed on wild-type STAT3, and the preference score does not predict whether phosphorylation would enhance or inhibit transcription.</li><li>Disease-versus-normal MCL1 expression cannot isolate D661Y, distinguish phosphorylation from structural STAT3 activation, or establish BTK dependence. Without genotype and BTK-activity information, it tests only the downstream prediction.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>No suitable T-LGL leukemia context was available in CELLxGENE Census version 2025-11-08; the disease-label inventory contains no T-LGL leukemia label</p><h5>Predictions tested</h5><ul><li>MCL1 upregulation was pre-registered but could not be tested</li></ul><h5>Observed results</h5><p>No differential-expression comparison was run</p><h5>Limitations</h5><p>Disease-labeled expression data cannot establish STAT3 D661Y status, BTK activity, Y661 phosphorylation, or mutation-specific causation; an unrelated disease would not adequately test the specified prediction</p><p><strong>Verdict:</strong> UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>BTK phosphorylation of the tyrosine created by STAT3 D661Y may sustain MCL1 transcription in T-LGL leukemia</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3693860' target='_blank' rel='noopener'>Somatic STAT3 Mutations in Large Granular Lymphocytic Leukemia</a></p><p class='muted'>Identified STAT3 mutations in 31 of 77 patients, including D661Y in seven. Mutations clustered in the SH2 domain, and mutation-positive patients more often had neutropenia and rheumatoid arthritis; reported transcriptional activation assays specifically tested Y640F and D661V.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3693860</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11898704' target='_blank' rel='noopener'>Targeting STAT3 for Cancer Therapy: Focusing on Y705, S727, or Dual Inhibition?</a></p><p class='muted'>Reviews canonical Y705 and regulatory S727 phosphorylation, their upstream kinases, and their roles in cancer. Provides phosphorylation context but does not establish phosphorylation at the newly introduced Y661.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11898704</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/36240433' target='_blank' rel='noopener'>Aberrant function of pathogenic STAT3 mutant proteins is linked to altered stability of monomers and homodimers.</a></p><p class='muted'>Investigates pathogenic STAT3 mutants, including D661Y in the retrieved study material. Reports that cancer-associated SH2-domain gain-of-function mutants show increased homodimer stability and DNA binding, supporting a structural mechanism distinct from establishing a new phosphosite.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID36240433</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/28972595' target='_blank' rel='noopener'>Ibrutinib modulates the immunosuppressive CLL microenvironment through STAT3-mediated suppression of regulatory B-cell function and inhibition of the PD-1/PD-L1 pathway.</a></p><p class='muted'>Reports reduced STAT3 phosphorylation, IL-10 production, and immune-checkpoint signaling during ibrutinib treatment in chronic lymphocytic leukemia. Supports a pharmacological connection between BTK-inhibitor treatment and STAT3 signaling, but not direct BTK phosphorylation of STAT3 Y661.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID28972595</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2022.1000265/full' target='_blank' rel='noopener'>STAT3 mutations in “gray-zone” cases of T-cell large granular lymphocytic leukemia associated with autoimmune rheumatic diseases</a></p><p class='muted'>Detected STAT3 mutations in 14 of 25 patients with autoimmune rheumatic diseases and low-count clonal T-LGL proliferations, including D661Y in five patients. Extends the clinical context of this substitution to diagnostically challenging T-LGL presentations.</p><p class='muted' style='margin-top:6px'>ID: <code>FrontiersGrayZoneSTAT3</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7608443' target='_blank' rel='noopener'>T-cell expression of Bruton’s tyrosine kinase promotes autoreactive T-cell activation and exacerbates aplastic anemia</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC7608443</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC199188' target='_blank' rel='noopener'>Inhibition of STAT3 signaling leads to apoptosis of leukemic large granular lymphocytes and decreased Mcl-1 expression</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC199188</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

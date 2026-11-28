@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KDR p.N793S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>KDR p.N793S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>KDR</td></tr><tr><td>Mutation (CDS)</td><td>c.2378A&gt;G</td></tr><tr><td>Mutation (AA)</td><td>p.N793S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P35968' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P35968' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>N793S substitutes asparagine with serine in the juxtamembrane region, upstream of the kinase domain [<a href="#ref-2" class="ref-link" title="KDR (kinase insert domain receptor)/Vascular Endothelial Growth Factor Receptor 2 (VEGFR2)">2</a>]. No exact-substitution clinical classification, associated phenotype, or experimental study was identified in the retrieved literature; reports concerning other KDR substitutions do not establish N793S pathogenicity. The analysis identified an accessible, newly created S793 acceptor with significant predicted gains for multiple kinases, including AKT1/2/3, PAK-family kinases, and ROCK1/2; the accessible, EPSD-supported T799 window yielded no significant kinase changes. These are candidate phosphorylation changes, not evidence that S793 is phosphorylated in cells or that these kinases directly regulate N793S VEGFR2.</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>KDR N793S may let AKT prolong VEGFR2 signaling in breast tumor–associated lymphatic endothelium</h3><p>N793S creates a serine at position 793, eight residues before VEGFR2 Y801, with a predicted gain in substrate preference for AKT1, AKT2 and AKT3. Y801 is phosphorylated early during activation of purified VEGFR2 [<a href="#ref-3" class="ref-link" title="Characterizing the effects of the juxtamembrane domain on vascular endothelial growth factor receptor-2 enzymatic activity, autophosphorylation, and inhibition by axitinib.">3</a>], and Y801F impairs VEGF-stimulated PI3K recruitment and AKT activation in endothelial models [<a href="#ref-6" class="ref-link" title="Phosphorylation of tyrosine 801 of vascular endothelial growth factor receptor-2 is necessary for Akt-dependent endothelial nitric-oxide synthase activation and nitric oxide release from endothelial cells.">6</a>]. I predict that VEGF-A first activates AKT and that AKT then phosphorylates mutant S793, slowing the loss of nearby pY801 and extending the migratory signal after the ligand pulse ends. This feedback could amplify a disease-relevant response: VEGF-A/VEGFR2 signaling supports lymphatic endothelial migration, and its blockade reduced lymphangiogenesis in a breast tumor model [<a href="#ref-4" class="ref-link" title="Phosphorylation of Akt and ERK1/2 is required for VEGF-A/VEGFR2-induced proliferation and migration of lymphatic endothelium.">4</a>].</p><h4>Disease context</h4><ul><li>Breast cancer–associated lymphangiogenesis, conditional on N793S being present in the lymphatic endothelial cells rather than only in the carcinoma cells</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>793</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 793 (S)</p><p class='muted'>Position: <strong>793</strong></p><figure class="card">  <figcaption><strong>793</strong></figcaption>  <pre class="codeblock">
+Positions:  786                                793                                800  
+Wildtype:   L    R    T    V    K    R    A    <span class="mut">N</span>    G    G    E    L    K    T    G    
+Mutant:     L    R    T    V    K    R    A    <span class="mut">S</span>    G    G    E    L    K    T    G    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>AKT3</td><td>0.00%</td><td>92.10%</td><td>+92.10%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT1</td><td>0.00%</td><td>91.87%</td><td>+91.87%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT2</td><td>0.00%</td><td>91.02%</td><td>+91.02%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>After a VEGF-A pulse, site-localized targeted phosphoproteomics should detect pS793 on N793S VEGFR2. Depletion of the expressed AKT isoforms should reduce pS793 relative to total mutant receptor.</li><li>After ligand washout and acute blockade of further VEGFR2 kinase activity, pY801 should decay more slowly from its initial level in N793S cells than in wild-type or phospho-null A793 cells. AKT depletion before the pulse should remove this difference. Unchanged decay despite detectable, AKT-dependent pS793 would falsify the proposed feedback step.</li><li>After a matched VEGF-A pulse, N793S cells should retain AKT activity longer and migrate farther than wild-type cells. Restoring catalytically competent AKT after depletion should restore the mutant-specific migration increment; kinase-dead AKT should not.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human lymphatic endothelial cells carrying endogenous wild-type KDR, N793S, or the phospho-null S793A derivative of N793S (A793); confirm the key result in primary mammary lymphatic endothelial cells.</li></ul><h4>Assays</h4><ul><li>Pulse with VEGF-A, wash out ligand, and measure VEGFR2 pS793, pY801 and total receptor over time by targeted mass spectrometry. Use a parallel chase with VEGFR2 kinase blocked to distinguish slower pY801 loss from continued autophosphorylation.</li><li>Deplete the AKT isoforms detectable in the cells, then restore depletion-resistant wild-type or kinase-dead AKT1 at matched abundance. Test the genotype-by-rescue effect on pS793, pY801 decay and single-cell migration, rather than treating reduced migration after AKT depletion alone as evidence of feedback.</li><li>Test direct phosphorylation separately using purified active AKT1 and matched N793S and A793 juxtamembrane substrates, with mass spectrometric localization to S793.</li></ul><h4>Controls and confounders</h4><ul><li>Match total and surface VEGFR2, verify comparable initial receptor activation, and normalize each pY801 decay curve to its own starting value. Track receptor internalization so altered trafficking is not mistaken for local phosphate protection.</li><li>Use no-ligand and kinase-dead controls and a heavy pS793 peptide standard with site-determining fragments to distinguish S793 from nearby T799. Measure pY801 by mass spectrometry rather than relying on an antibody whose epitope may be affected by the nearby substitution.</li><li>Track individual cells over a window that separates migration from cell division. AKT rescue may restore ordinary migration in all genotypes; only restoration of the additional N793S response supports the proposed loop.</li></ul><h4>Feasibility notes</h4><p class='muted'>Establish recovery of the mutant peptide and sensitivity for pS793 before interpreting a negative result. Detecting pS793 and demonstrating slower pY801 decay are separate requirements.</p></details><details class='details' open><summary>Limitations</summary><ul><li>No supplied or retrieved study establishes S793 phosphorylation, N793S pathogenicity, or the variant&#x27;s presence in breast tumor–associated lymphatic endothelium. A carcinoma-cell genotype alone would not establish the required endothelial genotype.</li><li>Several other kinases gained predicted preference for S793. The scores do not identify the cellular kinase or establish that adding a phosphate prolongs rather than shortens Y801 signaling.</li><li>Disease-versus-normal ESM1 expression tests VEGFR2 pathway activity, not N793S or AKT feedback specifically. VEGF-C can also induce ESM1 in lymphatic endothelial cells [<a href="#ref-7" class="ref-link" title="Transcriptional profiling of VEGF-A and VEGF-C target genes in lymphatic endothelium reveals endothelial-specific molecule-1 as a novel mediator of lymphangiogenesis">7</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>ESM1</span><span class='chip'>KDR</span><span class='chip'>AKT1</span><span class='chip'>AKT2</span><span class='chip'>AKT3</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;endothelial cell of lymphatic vessel&#x27; and disease == &#x27;invasive ductal breast carcinoma&#x27; and is_primary_data == True</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;endothelial cell of lymphatic vessel&#x27; and disease == &#x27;normal&#x27; and is_primary_data == True</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>AKT3</td><td>−0.231</td><td>−0.313</td><td>−6.7</td><td>3.58 &times; 10<sup>&minus;10</sup></td><td>1.79 &times; 10<sup>&minus;9</sup></td></tr><tr><td>KDR</td><td>+0.153</td><td>0.270</td><td>2.7</td><td>7.09 &times; 10<sup>&minus;3</sup></td><td>1.77 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>ESM1</td><td>+0.019</td><td>0.193</td><td>1.1</td><td>2.85 &times; 10<sup>&minus;1</sup></td><td>2.85 &times; 10<sup>&minus;1</sup></td></tr><tr><td>AKT2</td><td>+0.043</td><td>0.131</td><td>1.4</td><td>1.63 &times; 10<sup>&minus;1</sup></td><td>2.41 &times; 10<sup>&minus;1</sup></td></tr><tr><td>AKT1</td><td>−0.036</td><td>−0.087</td><td>−1.3</td><td>1.93 &times; 10<sup>&minus;1</sup></td><td>2.41 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Breast lymphatic endothelial cells in invasive ductal carcinoma versus normal breast, 142 versus 29,157 analyzed cells</p><h5>Predictions tested</h5><ul><li>ESM1 up</li></ul><h5>Observed results</h5><ul><li>ESM1 showed a weak positive difference (ln-scale mean difference 0.0194; Cohen&#x27;s d 0.193; q=0.285), failing all three evidence thresholds; 0 met, 0 opposed, 1 weak</li><li>Context-gene changes do not contribute to the verdict</li></ul><h5>Limitations</h5><p>Lymphatic capillary identity, primary-tumor status, and donor matching are not established by these filters; individual-cell Welch tests do not account for donor dependence. Disease labels do not identify KDR N793S carriers, and mRNA cannot establish S793 phosphorylation or prolonged pY801 signaling; even a positive result would only be consistent with, not demonstrate, mutation causality</p><p><strong>Verdict:</strong> UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>KDR N793S may let AKT prolong VEGFR2 signaling in breast tumor–associated lymphatic endothelium</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://ckb.genomenon.com/gene/show?geneId=3791' target='_blank' rel='noopener'>KDR: Gene Detail - Cancer Knowledgebase (CKB)</a></p><p class='muted'>Describes KDR/VEGFR2 as an endothelial receptor tyrosine kinase involved in angiogenesis and proliferation through RAF–MEK–MAPK and PI3K–AKT pathways. Reports KDR amplification, overexpression, and somatic mutations across tumor types.</p><p class='muted' style='margin-top:6px'>ID: <code>KDR_CKB</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://atlasgeneticsoncology.org/gene/41055/kdr-(kinase-insert-domain-receptor)-vascular-endothelial-growth-factor-receptor-2-(vegfr2)' target='_blank' rel='noopener'>KDR (kinase insert domain receptor)/Vascular Endothelial Growth Factor Receptor 2 (VEGFR2)</a></p><p class='muted'>Describes an intracellular region beginning at residue 786 and a kinase domain beginning at residue 834, placing N793 in the intervening juxtamembrane region. Reviews juxtamembrane Y801 phosphorylation and receptor signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>KDR_Atlas</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/19526984' target='_blank' rel='noopener'>Characterizing the effects of the juxtamembrane domain on vascular endothelial growth factor receptor-2 enzymatic activity, autophosphorylation, and inhibition by axitinib.</a></p><p class='muted'>Purified VEGFR2 constructs containing the juxtamembrane domain autophosphorylated faster than catalytic-domain-only constructs. Y801 phosphorylation preceded activation-loop phosphorylation, and inclusion of the juxtamembrane domain increased axitinib potency; the study does not establish S793 phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID19526984</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/22174934' target='_blank' rel='noopener'>Phosphorylation of Akt and ERK1/2 is required for VEGF-A/VEGFR2-induced proliferation and migration of lymphatic endothelium.</a></p><p class='muted'>VEGF-A activated VEGFR2 and stimulated PI3K-dependent AKT phosphorylation and PKC-dependent ERK1/2 phosphorylation in lymphatic endothelial cells; inhibiting these pathways reduced proliferation and migration. Blocking VEGF-A/VEGFR2 also reduced tumor lymphangiogenesis; these findings concern downstream AKT activation, not direct AKT phosphorylation of S793.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID22174934</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4867268' target='_blank' rel='noopener'>Identification of a novel pathogenic germline KDR variant in melanoma</a></p><p class='muted'>Reports higher serum VEGF and tumor microvessel density in KDR Q472H carriers and increased proliferation and invasion in variant-bearing melanoma cultures. Q472H cultures were sensitive to VEGFR2 antibody inhibition; the study concerns Q472H, not N793S.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4867268</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/17303569' target='_blank' rel='noopener'>Phosphorylation of tyrosine 801 of vascular endothelial growth factor receptor-2 is necessary for Akt-dependent endothelial nitric-oxide synthase activation and nitric oxide release from endothelial cells.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID17303569</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2532805' target='_blank' rel='noopener'>Transcriptional profiling of VEGF-A and VEGF-C target genes in lymphatic endothelium reveals endothelial-specific molecule-1 as a novel mediator of lymphangiogenesis</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC2532805</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

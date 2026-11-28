@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PIK3CA p.P539S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>PIK3CA p.P539S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>PIK3CA</td></tr><tr><td>Mutation (CDS)</td><td>c.1615C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P539S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P42336' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P42336' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>P539S replaces proline with serine at residue 539; no exact-substitution clinical or functional evidence was identified in the retrieved literature, so its pathogenicity and associated phenotype remain unresolved here. The residue lies near the established cancer-associated E542/E545 hotspots [<a href="#ref-1" class="ref-link" title="PIK3CA gene: MedlinePlus Genetics">1</a>]. The analysis identifies a newly created, accessible S539 acceptor with significant predicted gains for 17 kinases, including AURKA, CAMK2 family members, and IKBKE; the accessible, EPSD-supported T544 window shows no significant kinase-specificity change. These are computational predictions, not evidence that S539 is phosphorylated experimentally.</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>AURKA phosphorylation of the new PIK3CA S539 site may preserve PIP3 production during partial PI3Kα inhibition in breast cancer</h3><p>PIK3CA P539S creates Ser539 in p110α, and the predicted gain of AURKA preference at S539 suggests that AURKA could phosphorylate the mutant there. AURKA activity can sustain AKT/mTOR signaling during PI3K-pathway inhibition in breast cancer models [<a href="#ref-4" class="ref-link" title="Kinome rewiring reveals AURKA limits PI3K-pathway inhibitor efficacy in breast cancer">4</a>]. We hypothesize that phosphorylation at S539 increases PIP3 production by the p110α–p85 complex, leaving enough residual lipid signaling for P539S cells to survive partial PI3Kα inhibition better than matched controls. The distinguishing prediction is an AURKA-dependent increase in PIP3 that requires S539, not merely persistence of phosphorylated AKT.</p><h4>Disease context</h4><ul><li>Estrogen receptor-positive breast carcinoma; PIK3CA mutations are associated with this subtype [<a href="#ref-6" class="ref-link" title="PIK3CA mutations in breast cancer: reconciling findings from preclinical and clinical data">6</a>], but a clinical association has not been established for P539S.</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>539</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 539 (S)</p><p class='muted'>Position: <strong>539</strong></p><figure class="card">  <figcaption><strong>539</strong></figcaption>  <pre class="codeblock">
+Positions:  532                                539                                546  
+Wildtype:   K    A    I    S    T    R    D    <span class="mut">P</span>    L    S    E    I    T    E    Q    
+Mutant:     K    A    I    S    T    R    D    <span class="mut">S</span>    L    S    E    I    T    E    Q    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>AURKA</td><td>0.00%</td><td>73.27%</td><td>+73.27%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Site-localized targeted phosphoproteomics should detect pS539 in P539S p110α when AURKA is active. Acute AURKA depletion should reduce pS539 relative to total mutant p110α before cell-cycle composition changes.</li><li>Active AURKA should increase PIP3 production by purified P539S p110α–p85 more than by WT or nonphosphorylatable P539A complexes. Detecting pS539 without an increase in lipid kinase activity would argue against the proposed activating effect.</li><li>Under partial PI3Kα inhibition, P539S cells should retain more PIP3 and show greater clonogenic survival than matched WT and P539A cells. AURKA depletion should remove that advantage; a change in AKT phosphorylation alone, without a genotype-dependent PIP3 change, would not support the mechanism.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>An ER-positive, PTEN-intact breast cancer model without another activating PIK3CA allele, edited at the endogenous locus to produce matched WT, P539S and P539A cells.</li><li>Purified full-length p110α–p85α complexes of the same three genotypes for direct phosphorylation and lipid kinase assays.</li></ul><h4>Assays</h4><ul><li>Quantify mutant pS539 by targeted mass spectrometry using a heavy phosphopeptide standard and fragment ions that distinguish S539 from neighboring S541 and T544.</li><li>Expose purified complexes to active or kinase-dead AURKA, remove AURKA, and measure both site phosphorylation and conversion of PIP2 to PIP3.</li><li>Acutely deplete AURKA and rescue with depletion-resistant active or kinase-dead AURKA. Measure PIP3 and phospho-AKT early, then clonogenic recovery after partial alpelisib exposure. Only active AURKA should restore the additional PIP3 and survival attributable to S539.</li></ul><h4>Controls and confounders</h4><ul><li>Match PIK3CA allele dosage, p110α abundance and p85 association across independent clones. P539A controls for loss of proline; comparing the same P539S complex with and without active AURKA also controls for a phosphorylation-independent serine effect.</li><li>Match cell-cycle phase and collect early signaling readouts before AURKA depletion causes mitotic arrest. Normalize clonogenic survival to each genotype&#x27;s drug-free control.</li><li>Include a phosphatase-treated sample for site assignment and a PI3Kα inhibitor dose response to distinguish residual enzyme output from altered drug sensitivity.</li></ul><h4>Feasibility notes</h4><p class='muted'>Establish endogenous pS539 and its AURKA dependence before interpreting drug response. A peptide kinase assay alone cannot establish phosphorylation or activation of intact PI3Kα.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Neither physiological S539 phosphorylation nor its effect on lipid kinase activity is established. Other predicted kinases could phosphorylate S539, and the phosphate could be neutral or inhibitory.</li><li>Disease-versus-normal FASN expression cannot isolate P539S or identify AURKA as its kinase. Without tumor genotyping, it tests only the proposed downstream pathway direction.</li><li>The predicted survival advantage concerns partial inhibition in a model; it is not evidence of clinical alpelisib resistance.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>FASN</span><span class='chip'>PIK3CA</span><span class='chip'>AURKA</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;malignant cell&#x27; and disease == &#x27;estrogen-receptor positive breast cancer&#x27; and is_primary_data == True</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;luminal hormone-sensing cell of mammary gland&#x27; and disease == &#x27;normal&#x27; and is_primary_data == True</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>FASN</td><td>+0.414</td><td>0.473</td><td>59.4</td><td>0</td><td>0</td></tr><tr><td>PIK3CA</td><td>−0.080</td><td>−0.219</td><td>−42.6</td><td>0</td><td>0</td></tr><tr><td>AURKA</td><td>+0.033</td><td>0.369</td><td>22.5</td><td>2.45 &times; 10<sup>&minus;110</sup></td><td>2.45 &times; 10<sup>&minus;110</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>ER-positive breast cancer malignant cells versus normal breast hormone-sensing luminal cells</p><h5>Predictions tested</h5><ul><li>FASN up; one preregistered prediction</li></ul><h5>Observed results</h5><ul><li>FASN increased by 0.414 on the ln(CPTT + 1) scale, Cohen&#x27;s d = 0.473, reported q = 0; all thresholds met</li><li>AURKA and PIK3CA are context genes only and do not affect the verdict</li></ul><h5>Limitations</h5><p>P539S genotype, untreated status, donor matching, malignant luminal identity, and comparable cell-cycle states were not established; malignant-versus-normal lineage and dataset differences may confound the comparison. Cell-level Welch tests do not account for within-donor dependence. This disease-associated expression difference is consistent with the prediction but cannot establish mutation causality, AURKA-dependent S539 phosphorylation, increased PIP3, or resistance to partial PI3Kα inhibition</p><p><strong>Verdict:</strong> SUPPORTS</p><p><strong>Confidence:</strong> medium</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>AURKA phosphorylation of the new PIK3CA S539 site may preserve PIP3 production during partial PI3Kα inhibition in breast cancer</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://medlineplus.gov/genetics/gene/pik3ca' target='_blank' rel='noopener'>PIK3CA gene: MedlinePlus Genetics</a></p><p class='muted'>Describes p110α function, PI3K-dependent cellular activities, cancer-associated hotspots including E542/E545, and mosaic overgrowth disorders. It does not establish clinical significance for P539S.</p><p class='muted' style='margin-top:6px'>ID: <code>PIK3CAMedlinePlus</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/18079394' target='_blank' rel='noopener'>The structure of a human p110alpha/p85alpha complex elucidates the effects of oncogenic PI3Kalpha mutations.</a></p><p class='muted'>Reports a 3.0 Å structure of a p110α/p85α complex and shows that many oncogenic mutations occur at regulatory interfaces. The findings suggest mechanisms by which interface disruption can alter PI3K regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID18079394</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/31980592' target='_blank' rel='noopener'>PIK3CA gene mutations in the helical domain correlate with high tumor mutation burden and poor prognosis in metastatic breast carcinomas with late-line therapies.</a></p><p class='muted'>Examines PI3K/AKT pathway alterations in 193 previously treated metastatic breast cancer patients. Reports associations between helical-domain PIK3CA mutations, tumor mutation burden, and prognosis; these domain-level findings do not establish P539S-specific effects.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID31980592</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6051919' target='_blank' rel='noopener'>Kinome rewiring reveals AURKA limits PI3K-pathway inhibitor efficacy in breast cancer</a></p><p class='muted'>Reports that Aurora kinase activity sustains AKT/mTOR signaling during PI3K-pathway inhibition in breast cancer models, and combined inhibition suppresses residual signaling. This provides pathway context for predicted AURKA involvement, not evidence of direct phosphorylation of PIK3CA S539.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC6051919</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3358464' target='_blank' rel='noopener'>PI3K-Independent AKT Activation in Cancers: A Treasure Trove for Novel Therapeutics</a></p><p class='muted'>Reviews PI3K-independent AKT activation by kinases including IKBKE and TBK1 in cancer. It supports pathway-level relevance of IKBKE but does not demonstrate PIK3CA S539 phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3358464</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4054885' target='_blank' rel='noopener'>PIK3CA mutations in breast cancer: reconciling findings from preclinical and clinical data</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC4054885</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/12531699' target='_blank' rel='noopener'>Regulation of fatty acid synthase expression in breast cancer by sterol regulatory element binding protein-1c.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID12531699</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

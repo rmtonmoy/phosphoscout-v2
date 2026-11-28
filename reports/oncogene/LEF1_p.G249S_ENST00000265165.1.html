@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LEF1 p.G249S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>LEF1 p.G249S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>LEF1</td></tr><tr><td>Mutation (CDS)</td><td>c.745G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.G249S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q9UJU2' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q9UJU2' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>G249S replaces glycine with serine in a proline-rich segment, creating a candidate S249-P250 phosphorylation motif. No exact-substitution clinical or experimental report was identified in the retrieved sources, so its pathogenicity and associated phenotypes remain undetermined. The new S249 window passed the structural accessibility gate and showed significant predicted specificity gains for CDK4/6/7, nine MAPKs, and NLK. These are computational predictions rather than evidence of S249 phosphorylation; published NLK-sensitive LEF1 residues include T155 and S166, not the newly created site [<a href="#ref-1" class="ref-link" title="LEF1 - Lymphoid enhancer-binding factor 1 - Homo sapiens (Human) | UniProtKB">1</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>NLK phosphorylation of the new LEF1 S249 site could reduce FGF4 expression during tooth-bud development</h3><p>G249S creates an S249–P250 motif with a predicted gain of NLK substrate preference at S249. NLK can inhibit LEF1/TCF-dependent transcription through other sites; the published DNA-binding defect was demonstrated for TCF4, not for LEF1 S249 [<a href="#ref-3" class="ref-link" title="Regulation of lymphoid enhancer factor 1/T-cell factor by mitogen-activated protein kinase-related Nemo-like kinase-dependent phosphorylation in Wnt/beta-catenin signaling">3</a>][<a href="#ref-1" class="ref-link" title="LEF1 - Lymphoid enhancer-binding factor 1 - Homo sapiens (Human) | UniProtKB">1</a>]. I predict that, in tooth-bud epithelium, NLK would phosphorylate S249 and reduce LEF1 occupancy at an FGF4 regulatory element, lowering FGF4 transcription. Fgf4 is a direct LEF1 target, and exogenous FGF4 rescues tooth development in Lef1-null mouse explants [<a href="#ref-6" class="ref-link" title="FGF4, a direct target of LEF1 and Wnt signaling, can rescue the arrest of tooth organogenesis in Lef1(-/-) mice.">6</a>]; insufficient epithelial FGF4 could therefore impair the bud-to-cap transition and contribute to tooth agenesis.</p><h4>Disease context</h4><ul><li>Congenital tooth agenesis (hypodontia or oligodontia)</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>249</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 249 (S)</p><p class='muted'>Position: <strong>249</strong></p><figure class="card">  <figcaption><strong>249</strong></figcaption>  <pre class="codeblock">
+Positions:  242                                249                                256  
+Wildtype:   F    S    H    H    M    I    P    <span class="mut">G</span>    P    P    G    P    H    T    T    
+Mutant:     F    S    H    H    M    I    P    <span class="mut">S</span>    P    P    G    P    H    T    T    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>NLK</td><td>0.00%</td><td>76.15%</td><td>+76.15%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Site-localized targeted phosphoproteomics should detect pS249 in G249S dental epithelium. Its abundance relative to total mutant LEF1 should fall after acute NLK depletion and recover with wild-type, but not kinase-dead, NLK.</li><li>Before tooth-bud morphology diverges, G249S epithelium should show lower LEF1 occupancy at FGF4 and lower nascent FGF4 RNA than wild-type or nonphosphorylatable G249A epithelium. NLK depletion should preferentially narrow that genotype difference; an equal response across genotypes would not support an S249-specific mechanism.</li><li>FGF4 add-back should improve cap formation in G249S tooth-bud cultures without restoring LEF1 occupancy at FGF4. This would place the developmental defect downstream of reduced epithelial FGF4 supply.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human iPSC-derived dental epithelium carrying heterozygous G249S, heterozygous G249A, or wild-type LEF1, each paired with the same unedited odontogenic mesenchyme.</li></ul><h4>Assays</h4><ul><li>Measure pS249 by targeted mass spectrometry after LEF1 enrichment, using a heavy phosphopeptide standard and fragments that distinguish S249 from neighboring acceptors. Test direct phosphorylation in parallel with purified active versus kinase-dead NLK.</li><li>Cross LEF1 genotype with acute NLK depletion and rescue by depletion-resistant wild-type or kinase-dead NLK. Measure LEF1 occupancy at FGF4 by CUT&amp;RUN and nascent epithelial FGF4 RNA before scoring morphology.</li><li>Measure adjacent mesenchymal FGF3 by spatial RNA detection and score bud-to-cap progression with and without FGF4 add-back.</li></ul><h4>Controls and confounders</h4><ul><li>Match developmental stage, Wnt input, nuclear LEF1, and nuclear β-catenin. Compare equivalent epithelial cell states so that loss of signaling-center cells does not masquerade as reduced FGF4 per cell.</li><li>Compare G249S and G249 controls on the same T155A/S166A background to test whether S249 confers NLK sensitivity beyond the established sites [<a href="#ref-1" class="ref-link" title="LEF1 - Lymphoid enhancer-binding factor 1 - Homo sapiens (Human) | UniProtKB">1</a>].</li><li>Use both G249A and a wild-type revertant: G249A prevents phosphorylation but does not restore the original glycine. Test the genotype-by-NLK interaction rather than interpreting an NLK effect alone.</li></ul><h4>Feasibility notes</h4><p class='muted'>First confirm that the epithelial model expresses NLK, the LEF1 isoform containing residue 249, and Wnt-responsive FGF4. A model that does not form a recognizable bud-to-cap transition can test the molecular mechanism but not the morphogenetic rescue.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Neither phosphorylation of S249 nor pathogenicity of G249S has been demonstrated. The wild-type score is zero because glycine is not a phosphoacceptor; the score difference does not measure site occupancy or identify the cellular kinase.</li><li>The inhibitory effect on LEF1 occupancy is an extrapolation, and the dental FGF4–FGF3 evidence comes from mouse tissue. Either link could fail in human dental epithelium.</li><li>Disease-versus-normal RNA cannot isolate G249S or NLK activity. Without stage- and compartment-matched developing tooth germs, the expression predictions are untested; adult dental tissue is not a substitute.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>No suitable human congenital tooth agenesis context was found in CELLxGENE Census 2025-11-08</p><h5>Predictions tested</h5><p>None; pre-registered predictions were FGF4 down in late-bud dental epithelial tip cells and FGF3 down in adjacent dental mesenchyme</p><h5>Observed results</h5><p>No differential-expression comparison was run because tooth agenesis and an appropriate disease synonym were absent from the available disease labels</p><h5>Limitations</h5><p>The required stage-specific dental populations were not explicitly represented among available cell-type labels; the predictions concern distinct epithelial and mesenchymal compartments and should not be evaluated by pooling them; Census disease labels do not establish LEF1 G249S status, and disease-versus-normal expression cannot establish mutation causality</p><p><strong>Verdict:</strong> UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>NLK phosphorylation of the new LEF1 S249 site could reduce FGF4 expression during tooth-bud development</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/Q9UJU2/entry' target='_blank' rel='noopener'>LEF1 - Lymphoid enhancer-binding factor 1 - Homo sapiens (Human) | UniProtKB</a></p><p class='muted'>Curates LEF1 transcriptional functions, Wnt pathway participation, interactions, and disease-associated variants. Combined mutagenesis at residues 155 and 166 reduces phosphorylation by NLK; the retrieved annotations do not establish phosphorylation at S249.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtQ9UJU2</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5489786' target='_blank' rel='noopener'>Wnt signaling pathway protein LEF1 in cancer, as a biomarker for prognosis and a target for treatment</a></p><p class='muted'>Reviews LEF1 functions in Wnt signaling, stem-cell maintenance, organ development, and epithelial–mesenchymal transition. Describes aberrant LEF1 expression in tumorigenesis, proliferation, migration, and invasion across multiple cancer types.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID28670499</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/12556497' target='_blank' rel='noopener'>Regulation of lymphoid enhancer factor 1/T-cell factor by mitogen-activated protein kinase-related Nemo-like kinase-dependent phosphorylation in Wnt/beta-catenin signaling</a></p><p class='muted'>Reports NLK-dependent phosphorylation as a mechanism for downregulating LEF1/TCF transcriptional activity. Phosphorylation of TCF-4 inhibits DNA binding by the β-catenin–TCF-4 complex, and mutation of the relevant threonines abrogates this inhibition.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID12556497</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.molbiolcell.org/doi/10.1091/mbc.e16-07-0547' target='_blank' rel='noopener'>NLK-mediated phosphorylation of HDAC1 negatively regulates Wnt signaling</a></p><p class='muted'>Reports increased proliferation and sustained Lef1–β-catenin interaction in NLK-deficient primary fibroblasts. NLK phosphorylates HDAC1 at S421, providing an additional mechanism for repression of β-catenin/Lef1-mediated transcription rather than evidence for LEF1 S249 phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>NLKHDAC1</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2022.858782/full' target='_blank' rel='noopener'>Phosphorylation-Dependent Regulation of WNT/Beta-Catenin Signaling</a></p><p class='muted'>Reviews phosphorylation-dependent control of Wnt signaling, including TAK1–NLK inhibition of TCF DNA binding and MAPK pathway cross-talk. Discusses cancer relevance of dysregulated β-catenin regulation but does not validate the predicted kinase gains at LEF1 S249.</p><p class='muted' style='margin-top:6px'>ID: <code>WntPhosphorylationReview</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/12502739' target='_blank' rel='noopener'>FGF4, a direct target of LEF1 and Wnt signaling, can rescue the arrest of tooth organogenesis in Lef1(-/-) mice.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID12502739</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9605476' target='_blank' rel='noopener'>Novel Candidate Genes for Non-Syndromic Tooth Agenesis Identified Using Targeted Next-Generation Sequencing</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC9605476</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

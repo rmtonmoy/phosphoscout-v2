@@ -1,0 +1,150 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LMTK2 p.S513L</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>LMTK2 p.S513L</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#confidence" target="_self" aria-label="Jump to Confidence">Confidence</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>LMTK2</td></tr><tr><td>Mutation (CDS)</td><td>c.1538C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.S513L</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q8IWU2' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q8IWU2' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>S513L replaces an EPSD-supported phosphoserine with leucine, removing the phosphorylation acceptor at residue 513. No mutation-specific clinical classification, phenotype association, or functional study was identified in the retrieved literature. The S512, S513, and S515 windows all passed the accessibility criterion; only the S513-loss window produced significant predicted changes, with ACVR1, ACVR1B, ACVR2A, BMPR1A, and TGFBR1 scores falling to zero. These are computational predictions of acceptor loss, not evidence that these receptors directly phosphorylate LMTK2 S513; published LMTK2–Smad2 signaling provides pathway context but does not establish that enzyme–site relationship [<a href="#ref-2" class="ref-link" title="Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo.">2</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>LMTK2 S513L may weaken TGF-β-induced growth arrest by reducing SMAD2 binding to kinesin</h3><p>S513L removes the serine acceptor at LMTK2 position 513 and produces a predicted loss of TGFBR1 substrate recognition at that site. LMTK2 signals through PP1C to increase inhibitory GSK3β S9 phosphorylation, reduce KLC2 phosphorylation, and promote SMAD2 binding to KLC2 [<a href="#ref-2" class="ref-link" title="Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo.">2</a>]. The hypothesis is that activated TGFBR1 phosphorylates wild-type LMTK2 at S513 to promote this cargo-binding step; S513L would therefore reduce KLC2-bound SMAD2 despite intact receptor kinase activity. Because SMAD2 can induce p21 in growth-suppressive prostate cancer models [<a href="#ref-6" class="ref-link" title="Matriptase-2/NR4A3 axis switches TGF-β action toward suppression of prostate cancer cell invasion, tumor growth, and metastasis.">6</a>], the predicted phenotype is weaker p21 induction and less growth arrest after TGF-β stimulation.</p><h4>Disease context</h4><ul><li>Prostate adenocarcinoma retaining a growth-suppressive epithelial response to TGF-β</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>513</strong></h4><p class='muted'>Position 513 was a proven phosphosite (S) in the EPSD database before mutation</p><p class='muted'>Position: <strong>513</strong></p><figure class="card">  <figcaption><strong>513</strong></figcaption>  <pre class="codeblock">
+Positions:  506                                513                                520  
+Wildtype:   P    V    E    V    F    E    S    <span class="mut">S</span>    L    S    D    P    G    P    G    
+Mutant:     P    V    E    V    F    E    S    <span class="mut">L</span>    L    S    D    P    G    P    G    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>TGFBR1</td><td>66.01%</td><td>0.00%</td><td>−66.01%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>After TGF-β stimulation, site-localized targeted phosphoproteomics should detect an increase in wild-type LMTK2 pS513 relative to total LMTK2. Acute TGFBR1 depletion should diminish that increase; active, but not kinase-dead, TGFBR1 should restore it.</li><li>Purified active TGFBR1 should phosphorylate S513 on a wild-type LMTK2 fragment above kinase-dead background. A signal confined to neighboring S512 or S515 would not support direct phosphorylation of S513.</li><li>At matched receptor activity and LMTK2 abundance, S513L and phospho-null S513A cells should show less KLC2-bound SMAD2, less nuclear SMAD2 accumulation, and a smaller TGF-β-induced decrease in DNA synthesis than wild type. If cargo binding and growth arrest remain intact, loss of the acceptor alone does not support the proposed mechanism.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Human prostate adenocarcinoma organoids with a verified TGF-β-induced growth arrest, using isogenic endogenous LMTK2 wild-type, S513L, S513A, and L513-to-serine revertant lines.</li></ul><h4>Assays</h4><ul><li>Measure pS513 after a TGF-β pulse in cells and in the purified TGFBR1–LMTK2 fragment assay. Use positional phosphopeptide standards and fragment ions that distinguish S513 from S512 and S515.</li><li>Measure the proposed sequence of effects: GSK3β pS9 by immunoblot, SMAD2 bound per unit of immunoprecipitated KLC2, nuclear SMAD2 by imaging, and growth arrest by EdU incorporation.</li><li>Cross LMTK2 genotype with acute TGFBR1 depletion and active or kinase-dead receptor add-back. Active receptor should restore full cargo binding and growth arrest in wild-type and site-reverted cells, but not in S513L or S513A cells; residual signaling in the mutants is compatible with the hypothesis.</li></ul><h4>Controls and confounders</h4><ul><li>Match LMTK2 abundance and membrane localization across genotypes. Measure receptor kinase activity independently of cellular SMAD2 transport, using recombinant SMAD2 as a positive-control substrate.</li><li>Use independent edited clones and unstimulated controls. Receptor inhibition alone cannot distinguish loss of canonical receptor-to-SMAD2 signaling from loss of the proposed LMTK2 branch.</li></ul><h4>Feasibility notes</h4><p class='muted'>Establish that endogenous wild-type pS513 can be localized and quantified before interpreting a negative result. Absence of pS513 on the leucine-bearing protein is expected from its sequence and does not identify the kinase.</p></details><details class='details' open><summary>Limitations</summary><ul><li>No mutation-specific clinical or functional evidence was identified. Neither direct phosphorylation by TGFBR1 nor a requirement for pS513 in cargo binding has been demonstrated.</li><li>Disease-versus-normal single-cell RNA data cannot isolate S513L or establish kinase activity. Ligand exposure, tumor cell state, and other regulators of p21 and PAI-1 can alter both transcript readouts.</li><li>The growth-arrest prediction does not extend to tumors in which TGF-β no longer elicits a cytostatic response.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>CDKN1A</span><span class='chip'>SERPINE1</span><span class='chip'>LMTK2</span><span class='chip'>TGFBR1</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;prostate gland&#x27; and cell_type == &#x27;luminal cell of prostate epithelium&#x27; and disease == &#x27;prostatic acinar adenocarcinoma&#x27; and is_primary_data == True</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;prostate gland&#x27; and cell_type == &#x27;luminal cell of prostate epithelium&#x27; and disease == &#x27;normal&#x27; and is_primary_data == True</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>SERPINE1</td><td>−0.158</td><td>−0.313</td><td>−42.0</td><td>0</td><td>0</td></tr><tr><td>LMTK2</td><td>−0.092</td><td>−0.207</td><td>−20.2</td><td>1.01 &times; 10<sup>&minus;89</sup></td><td>2.02 &times; 10<sup>&minus;89</sup></td></tr><tr><td>CDKN1A</td><td>−0.127</td><td>−0.215</td><td>−17.3</td><td>3.25 &times; 10<sup>&minus;66</sup></td><td>4.33 &times; 10<sup>&minus;66</sup></td></tr><tr><td>TGFBR1</td><td>+0.019</td><td>0.061</td><td>4.2</td><td>2.55 &times; 10<sup>&minus;5</sup></td><td>2.55 &times; 10<sup>&minus;5</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Prostate luminal cells from prostatic acinar adenocarcinoma versus normal samples, with 4,575 disease and 23,844 normal cells analyzed</p><h5>Predictions tested</h5><ul><li>CDKN1A down</li><li>SERPINE1 down</li></ul><h5>Observed results</h5><p>Both predictions met all registered thresholds; CDKN1A change=-0.127 and Cohen&#x27;s d=-0.215, SERPINE1 change=-0.158 and Cohen&#x27;s d=-0.313; effects are modest, with neither reaching |d|=0.5. Context genes did not contribute to scoring</p><h5>Limitations</h5><p>Disease labels do not establish LMTK2 S513L status, so these findings are consistent with the predicted expression pattern but cannot show mutation-specific causation or altered phosphorylation, SMAD2 transport, or growth arrest. Malignancy of individual luminal cells, untreated localized disease, donor matching, comparable TGF-β exposure, and retained cytostatic responsiveness were not established. Individual-cell Welch tests do not account for donor dependence or dataset confounding; tiny q-values are weak evidence without meaningful effects</p><p><strong>Verdict:</strong> SUPPORTS</p><p><strong>Confidence:</strong> medium</p></details></article>
+    </section>
+    
+
+    
+    <section id="confidence" aria-label="Confidence">
+      <div class="section-h">
+        <h2>Confidence</h2>
+      </div>
+      <p class="section-desc muted">Confidence level assigned to each hypothesis in this report.</p>
+      <article class='card'><p><strong>LMTK2 S513L may weaken TGF-β-induced growth arrest by reducing SMAD2 binding to kinesin</strong></p><p>Confidence: <strong>low</strong></p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2019.00024/full' target='_blank' rel='noopener'>Unraveling the Function of Lemur Tyrosine Kinase 2 Network</a></p><p class='muted'>Reviews LMTK2 as a transmembrane serine/threonine kinase regulating trafficking, nerve growth factor signaling, apoptosis, and chloride transport. Describes Cdk5/p35-dependent phosphorylation at LMTK2 S1418, a distinct site from S513.</p><p class='muted' style='margin-top:6px'>ID: <code>LMTK2Network</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/21996745' target='_blank' rel='noopener'>Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo.</a></p><p class='muted'>Reports that LMTK2 signals through PP1C to increase inhibitory GSK3β S9 phosphorylation, reducing KLC2 phosphorylation and promoting Smad2 cargo binding. LMTK2 depletion impairs TGF-β-induced Smad2 signaling; the paper also identifies prostate cancer susceptibility as relevant genetic context.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID21996745</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8196904' target='_blank' rel='noopener'>Lemur Tyrosine Kinases and Prostate Cancer: A Literature Review</a></p><p class='muted'>Reviews LMTK2 involvement in prostate cancer and androgen receptor regulation. Summarizes evidence that reduced LMTK2 expression increases androgen receptor transcriptional activity and promotes proliferation and tumor-forming capacity in prostate cancer models.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC8196904</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.jbc.org/article/S0021-9258(20)38706-8/fulltext' target='_blank' rel='noopener'>LMTK2-mediated Phosphorylation Regulates CFTR Endocytosis</a></p><p class='muted'>Reports that LMTK2-mediated phosphorylation of CFTR S737 facilitates endocytosis and reduces cell-surface CFTR chloride channel density in human airway epithelial cells. This establishes a downstream phosphorylation function of LMTK2, not regulation of LMTK2 S513.</p><p class='muted' style='margin-top:6px'>ID: <code>LMTK2CFTR</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.cell.com/cell/fulltext/S0092-8674%2823%2900851-6' target='_blank' rel='noopener'>TGF-β signaling in health and disease</a></p><p class='muted'>Reviews TGF-β superfamily receptor–SMAD signaling, including TGFBR1, activin receptors ACVR1B and ACVR2A, and BMP receptors. Provides pathway context for the predicted kinase hits but does not establish LMTK2 S513 as their substrate.</p><p class='muted' style='margin-top:6px'>ID: <code>TGFbetaHealthDisease</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/35418692' target='_blank' rel='noopener'>Matriptase-2/NR4A3 axis switches TGF-β action toward suppression of prostate cancer cell invasion, tumor growth, and metastasis.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID35418692</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>
